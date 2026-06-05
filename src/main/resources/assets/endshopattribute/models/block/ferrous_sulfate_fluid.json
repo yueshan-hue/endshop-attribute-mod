@@ -1,0 +1,6 @@
+{
+  "textures": {
+    "still": "endshopattribute:block/ferrous_sulfate_still",
+    "flowing": "endshopattribute:block/ferrous_sulfate_flow"
+  }
+}

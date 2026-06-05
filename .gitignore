@@ -1,0 +1,122 @@
+# Gradle
+.gradle/
+.gradle_repo/
+build/
+
+# IDE
+.idea/
+.vscode/
+.eclipse/
+
+# Runtime
+runtime/
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# OS generated files
+Thumbs.db
+.DS_Store
+
+# Environment variables
+.env
+
+# Local configuration files
+local.properties
+
+# Mod files
+*.jar
+
+# Run directory
+run/
+
+# Executable files
+*.exe
+
+# Image files
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+
+# Archive files
+*.zip
+*.rar
+*.7z
+
+# Skin directories
+终末地皮肤/
+
+# Windows generated files
+Thumbs.db
+
+# Mac generated files
+.DS_Store
+
+# Documentation and guide files (除了 README.md)
+BATTLE_SYSTEM_IMPLEMENTATION_PLAN.md
+ENCYCLOPEDIA_SYSTEM_REPORT.md
+GAME_ASSET_EXTRACTION_GUIDE.md
+MINE_AND_SLASH_IMPLEMENTATION_REPORT.md
+STATUS_EFFECT_USAGE.md
+VILLAGER_CURRENCY_CONFIG_GUIDE.md
+VILLAGER_CURRENCY_QUICK_REFERENCE.md
+VILLAGER_PROFESSION_TRADE_CONFIG_GUIDE.md
+
+# Build error logs
+build_errors.txt
+build_errors2.txt
+
+# Configuration examples
+*_config_example.json
+*_config_example.toml
+*_example.json
+*_example.toml
+daily_signin_config_example.toml
+enemy_level_config_example.json
+chaos_affix_config_example.json
+talent_tree_config_example.json
+talent_tree_layout_example.json
+villager_profession_trade_config_example.toml
+villager_profession_trades_example.json
+villager_trade_config_example.toml
+
+# Python scripts
+*.py
+
+# JSON data files
+missing_translations.json
+weapon_id_mapping.txt
+weapon_items_code.txt
+weapon_items_generated.txt
+weapon_registry_code.txt
+zh_cn_weapons.json
+
+# 3D model files
+*.bbmodel
+ice_crystal.bbmodel
+
+# First run lock
+.first_run_lock
+
+# Chinese named folders (weapons, enemies, armor, textures, etc.)
+物品/
+终末地敌人/
+终末地武器/
+装备贴图/
+远程攻击弹药/
+终末地皮肤/
+进程导出武器/
+
+# Generated textures
+generated_textures_source/
+test_output/
+
+# WebP images
+*.webp

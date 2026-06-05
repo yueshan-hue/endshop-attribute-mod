@@ -1,0 +1,1101 @@
+{
+  "item.endshopattribute.encyclopedia_book": "终末地百科",
+  "item.endshopattribute.encyclopedia_book.tooltip": "点击打开教程百科",
+  
+  "gui.endshopattribute.encyclopedia.title": "终末地百科",
+  "gui.endshopattribute.encyclopedia.select_hint": "选择一个教程查看详情",
+  "gui.endshopattribute.encyclopedia.related": "相关教程：",
+  
+  "tutorial.category.interface": "基本界面",
+  "tutorial.category.growth": "干员成长",
+  "tutorial.category.exploration": "探索进程",
+  "tutorial.category.construction": "地区建设",
+  "tutorial.category.ship": "帝江号",
+  "tutorial.category.battle": "基础战斗",
+  "tutorial.category.battle_basic": "基础战斗",
+  "tutorial.category.battle_physics": "物理异常",
+  "tutorial.category.battle_spell": "法术附着",
+  "tutorial.category.battle_burst": "法术爆发",
+  "tutorial.category.battle_abnormal": "法术异常",
+  "tutorial.category.battle_buff": "增益与减益",
+  "tutorial.category.industry": "工业基础",
+  "tutorial.category.industry_basic": "工业基础",
+  "tutorial.category.industry_recipe": "配方与生产",
+  "tutorial.category.industry_mining": "采矿与加工",
+  "tutorial.category.industry_logistics": "物流与存储",
+  "tutorial.category.industry_combat": "作战设备",
+  "tutorial.category.industry_pipe": "管道与高级设备",
+  "tutorial.category.explore": "基础探索",
+  "tutorial.category.explore_basic": "基础探索",
+  "tutorial.category.explore_tool": "便捷工具",
+  "tutorial.category.explore_facility": "设施与电力",
+  "tutorial.category.explore_device": "机关与装置",
+  "tutorial.category.explore_advance": "进阶探索",
+  "tutorial.category.explore_water": "水域机关",
+  "tutorial.category.explore_wuling": "武陵地区",
+  
+  "tutorial.unlock.always": "默认解锁",
+  "tutorial.unlock.has_operator": "拥有至少1名干员",
+  "tutorial.unlock.has_elite": "拥有精英化干员",
+  
+  "tutorial.interface.protocol.title": "协议同步器",
+  "tutorial.interface.protocol.content.1": "协议同步器是集成探索中各项功能的控制面板。",
+  "tutorial.interface.protocol.content.2": "点击中央区域可打开地区总览，按下M键也可打开。",
+  
+  "tutorial.interface.map.title": "地图",
+  "tutorial.interface.map.content.1": "在地图中可查看当前区域的地形与各项信息。",
+  "tutorial.interface.map.content.2": "可选中地图上的各种标记物查看具体内容，如协议传送点、任务追踪点等。",
+  
+  "tutorial.interface.inventory.title": "背包与仓库",
+  "tutorial.interface.inventory.content.1": "在塔卫二采集到的物品，以及通过集成工业系统生产的物品，会存放在背包与仓库中。",
+  "tutorial.interface.inventory.content.2": "当背包装满物品后，无法将新的物品放入背包。",
+  
+  "tutorial.interface.vault.title": "贵重品库",
+  "tutorial.interface.vault.content.1": "武器、基质、装备和其他珍贵物品会存储于贵重品库中，与背包、仓库不共通。",
+  
+  "tutorial.interface.team.title": "编队",
+  "tutorial.interface.team.content.1": "在编队界面中，可以查看并调整当前探索小队的编队情况。请合理安排干员编队以应对不同的挑战。",
+  
+  "tutorial.interface.friends.title": "好友",
+  "tutorial.interface.friends.content.1": "个人名片中可查看管理员的各项信息，可用于对其他玩家显示。",
+  "tutorial.interface.friends.content.2": "好友系统中集成了个人名片、好友列表、添加好友等功能。",
+  
+  "tutorial.interface.glory.title": "光荣之路",
+  "tutorial.interface.glory.content.1": "光荣之路中收纳了塔卫二蚀刻章的各种信息，可以自由编辑展示已获得的蚀刻章。",
+  "tutorial.interface.glory.content.2": "编辑好的蚀刻章会在个人名片与帝江号蚀刻章展示墙处展示。",
+  
+  "tutorial.interface.archive.title": "档案库",
+  "tutorial.interface.archive.content.1": "情报档案库是由终末地情报办公室S.O.W.维护的信息系统。",
+  "tutorial.interface.archive.content.2": "可在情报采集中，收集各个事件相关的线索，进行事件调查。",
+  
+  "tutorial.growth.upgrade.title": "干员升级",
+  "tutorial.growth.upgrade.content.1": "在干员详情页面中，可以通过消耗干员经验培养素材，增加干员的经验，提升干员的等级。",
+  "tutorial.growth.upgrade.content.2": "提升等级会提升干员的能力值与生命值。达到等级上限后需要进行精英化才能继续提升。",
+  
+  "tutorial.growth.talent.title": "天赋阵列",
+  "tutorial.growth.talent.content.1": "在干员的天赋阵列中，可以查看干员所有的战斗技能、能力与天赋、精英化进程。",
+  "tutorial.growth.talent.content.2": "精英化之后，可以提升战斗技能等级，激活更多的技能节点。",
+  
+  "tutorial.growth.attributes.title": "干员能力值",
+  "tutorial.growth.attributes.content.1": "每位干员都具备力量、敏捷、智识、意志四种能力值，四种能力会为干员提供不同属性加成。",
+  "tutorial.growth.attributes.content.2": "主能力提升时会额外提供大量攻击力加成，副能力则提供少量攻击力加成。",
+  
+  "tutorial.growth.potential.title": "干员潜能",
+  "tutorial.growth.potential.content.1": "可使用干员信物，提升干员潜能阶段，获得更多加成。重复招募干员时可获取该干员的潜能信物。",
+  "tutorial.growth.potential.content.2": "解锁干员的潜能阶段01、03、05时，能够获取干员留影，并在帝江号上自定义展示。",
+  
+  "tutorial.growth.weapon.title": "武器",
+  "tutorial.growth.weapon.content.1": "武器会为干员提供攻击力加成，每件武器都拥有若干个武器技能，分别提供不同的属性加成与技能效果。",
+  "tutorial.growth.weapon.content.2": "可将武器升级素材和其他武器作为经验素材进行武器升级。当武器达到一定等级时，需要使用武器突破素材来进行突破。",
+  
+  "tutorial.growth.matrix.title": "基质",
+  "tutorial.growth.matrix.content.1": "有时在战斗后，可以获取到活性化物质——基质。每个基质都有若干种能够对应提升的武器技能。",
+  
+  "tutorial.growth.matrix_etching.title": "基质蚀刻",
+  "tutorial.growth.matrix_etching.content.1": "可通过消耗不需要的基质，强化现有的基质。每次需要消耗一个无瑕基质，对另一个无瑕基质的一个附加技能进行蚀刻。",
+  "tutorial.growth.matrix_etching.content.2": "如果蚀刻成功，则基质的附加技能等级会获得提升。如果蚀刻失败，则会产生一定数量的冷却脂。",
+  "tutorial.growth.matrix_etching.content.3": "可使用一定数量的冷却脂，进行必定成功的基质蚀刻。",
+  
+  "tutorial.growth.equipment.title": "装备",
+  "tutorial.growth.equipment.content.1": "在装备页面中，可以为干员穿戴与更换各个部件的装备。每位干员都可穿戴护甲、护手和两件配件总共四件装备。",
+  
+  "tutorial.growth.equipment_craft.title": "装备制造",
+  "tutorial.growth.equipment_craft.content.1": "可使用集成工业系统制造装备，能够提高使用者的作战能力。获取装备制造模板后，即可制造对应的装备。",
+  "tutorial.growth.equipment_craft.content.2": "制造装备需要调度券与装备原件，装备原件可以通过装备原件机进行制造。",
+  
+  "tutorial.growth.equipment_refine.title": "装备精锻",
+  "tutorial.growth.equipment_refine.content.1": "装备精锻可通过消耗材料来提升金色品质装备的属性，可对金色品质装备的各初始属性进行精锻。",
+  "tutorial.growth.equipment_refine.content.2": "每次进行精锻操作，需消耗一件与待精锻装备相同部位的金色品质装备，以及一个与待精锻装备所属地区相同的精锻助剂。",
+  "tutorial.growth.equipment_refine.content.3": "作为精锻耗费的装备需含有待精锻属性，且初始值不小于待精锻装备对应属性初始值。",
+  "tutorial.growth.equipment_refine.content.4": "每次对装备属性进行精锻时，将积累精锻进度。积累达到上限时，下一次该装备属性精锻强化将必定成功。",
+  
+  "tutorial.exploration.permission.title": "权限等阶与行动资历",
+  "tutorial.exploration.permission.content.1": "推进主线任务达到一定阶段后，往往需要达到更高的权限等阶。随着权限等阶的提升，可以获得各种奖励。",
+  "tutorial.exploration.permission.content.2": "完成任务、冒险探索、探索协议空间、放置矿机等各项行动都能为管理员积累行动资历。",
+  "tutorial.exploration.permission.content.3": "可以在协议同步器中打开等阶晋升，查看后续权限等阶的奖励。",
+  
+  "tutorial.exploration.level.title": "探索等级",
+  "tutorial.exploration.level.content.1": "探索等级的提升会产生诸多影响：干员等级上限提升、稀有采集物和稀有矿物的存在数量上限提升、协议空间开放等级提升。",
+  "tutorial.exploration.level.content.2": "随着探索等级的提升，世界中敌人的等级也将一并提升。",
+  "tutorial.exploration.level.content.3": "探索等级达到3级之后，每次提升还需要完成探索等级验证任务才能提升。",
+  "tutorial.exploration.level.content.4": "可以在协议同步器中进行探索等级的下调和还原，每次下调后将会有一定的冷却时间。",
+  
+  "tutorial.exploration.manual.title": "行动手册",
+  "tutorial.exploration.manual.content.1": "行动手册系统中集成了行动节点、日常任务、战术训练等功能，可帮助您更快熟悉塔卫二的各项事务。",
+  
+  "tutorial.exploration.craft.title": "简易制作系统",
+  "tutorial.exploration.craft.content.1": "可在背包中进行简易制作，将原材料制作为有用的物品。例如可通过简易制作，将荞花制作成能够回复生命值的荞花粉末。",
+  
+  "tutorial.exploration.collect.title": "简制手册",
+  "tutorial.exploration.collect.content.1": "简制手册会记录采集过的各种物品的数量，根据不同资源的累计采集数量进度，可以领取不同的奖励，包括新的简制配方和产物升级。",
+  
+  "tutorial.exploration.item_use.title": "背包中物品的使用",
+  "tutorial.exploration.item_use.content.1": "获得可使用物品后，可以在背包中选中该物品并使用。使用后通常可以带来回复或增益的效果。",
+  
+  "tutorial.exploration.tactical.title": "战术物品",
+  "tutorial.exploration.tactical.content.1": "战术物品可以为战斗带来增益效果。可以在装备页面为每名干员装备一种战术物品，每种战术物品都有不同的生效条件及使用次数上限。",
+  
+  "tutorial.construction.system.title": "地区建设系统",
+  "tutorial.construction.system.content.1": "终末地的目标是建设发展塔卫二的各个地区，可通过地区建设系统来实现，居民的据点建设就是重要的一环。",
+  "tutorial.construction.system.content.2": "探索地区、向地区据点供货及其他各种方式都将获得地区建设值，累计地区建设值可提升地区建设等级。",
+  
+  "tutorial.construction.base.title": "据点管理",
+  "tutorial.construction.base.content.1": "与据点建立联系后，即可开启据点供货。据点会随时间生产谷地调度券。",
+  "tutorial.construction.base.content.2": "可以通过交易据点需要的货物获取据点存量的凭证。",
+  "tutorial.construction.base.content.3": "当获得足量据点发展值后，可进一步提升据点发展阶段，丰富据点需要的货品并获得更多报酬。",
+  
+  "tutorial.construction.supply.title": "物资调度",
+  "tutorial.construction.supply.content.1": "在物资调度中，可使用谷地调度券以较多的折扣购买商品，可通过升级物资调度员解锁更多商品的购买权限。",
+  
+  "tutorial.construction.flex.title": "弹性需求物资",
+  "tutorial.construction.flex.content.1": "弹性需求物资的价格会每天发生波动，可在价格较低时买入，在价格较高时出售以获取利润。",
+  "tutorial.construction.flex.content.2": "好友飞船上的弹性需求物资价格与当地价格存在差异，可前往拜访好友的飞船进行出售。",
+  
+  "tutorial.construction.storage.title": "仓储节点",
+  "tutorial.construction.storage.content.1": "通过解锁与升级仓储节点，可增加对应地区的仓库库存上限。",
+  
+  "tutorial.construction.delivery.title": "装箱运送",
+  "tutorial.construction.delivery.content.1": "装箱运送需要使用指定类型的物品进行装箱，通过升级仓储节点可解锁新的可运输类型、容量更大的包裹。",
+  "tutorial.construction.delivery.content.2": "装箱运送的目标是：在取货点取得货物，再运输至目标送货点。",
+  "tutorial.construction.delivery.content.3": "可通过接取他人委托的运送任务来赚取调度券，每日有接取上限。",
+  
+  "tutorial.construction.delegate.title": "转交运送委托",
+  "tutorial.construction.delegate.content.1": "货物装箱并接取运送委托后，可在任务系统中，将该送货任务委托给他人派送。",
+  "tutorial.construction.delegate.content.2": "将委托转交出去后，若被其他玩家完成，则双方均可获得等额的调度券尾款。",
+  
+  "tutorial.construction.monitor.title": "环境监测",
+  "tutorial.construction.monitor.content.1": "在环境监测终端中，可以通过接取并完成监测委托，获得报酬。每个监测委托都需要拍摄特定的图像进行记录。",
+  "tutorial.construction.monitor.content.2": "环境监测终端需要解锁后才能使用，可以通过花费调度券进行升级。",
+  "tutorial.construction.monitor.content.3": "看到光点时进行交互即可进入拍照模式，当相机中出现拍摄目标时拍下照片，即可完成委托。",
+  
+  "tutorial.construction.farming.title": "种植",
+  "tutorial.construction.farming.content.1": "可以在简易制作的种植调配类别中制造各种田块，拥有田块后将其放置在特定区域进行种植。种植有育苗、浇水、成长、收获四个阶段。",
+  
+  "tutorial.construction.wuling_farming.title": "武陵地区种植",
+  "tutorial.construction.wuling_farming.content.1": "部分田块只能在武陵地区种植，比如金石稻田块。部分田块需要进行多次浇水，可利用洒水机实现自动化浇水。",
+  "tutorial.construction.wuling_farming.content.2": "利用洒水机可实现自动化浇水。",
+  
+  "tutorial.construction.defense.title": "区域防护",
+  "tutorial.construction.defense.content.1": "部分据点中会设立预警终端，每当据点等级提升后，预警终端将提示新的入侵威胁。",
+  "tutorial.construction.defense.content.2": "预警终端在据点中已经显示出敌人的入侵路线，敌人会以此路线行动，破坏终点的指挥核心。",
+  "tutorial.construction.defense.content.3": "我方将在据点内部署指挥核心，敌人会试图破坏它。一旦防守作战开始，必须保护指挥核心不被敌人摧毁。",
+  "tutorial.construction.defense.content.4": "当入侵威胁存在时，完成干员介入作战后据点将进入短期安全，居民积累调度券的效率会获得临时加成。",
+  "tutorial.construction.defense.content.5": "完成同一风险度的自动防御作战，居民积累调度券的效率将会永久增加。",
+  
+  "tutorial.ship.core.title": "总控中枢",
+  "tutorial.ship.core.content.1": "总控中枢承担着帝江号的管理职能，在总控中枢的中控台可以查看帝江号的整体信息，可进行所有舱室的进驻管理。",
+  
+  "tutorial.ship.manufacture.title": "制造舱",
+  "tutorial.ship.manufacture.content.1": "制造舱可以随时间生产干员培养素材和武器培养素材。",
+  "tutorial.ship.manufacture.content.2": "在制造舱选定制造方案和数量后，进驻干员就会开始制造工作。升级舱室后，可以解锁更多制造方案。",
+  
+  "tutorial.ship.cultivate.title": "培养舱",
+  "tutorial.ship.cultivate.content.1": "培养舱可以生产干员突破、技能提升、武器进阶等培养素材。",
+  "tutorial.ship.cultivate.content.2": "在培养舱进行培养还需用到一种特殊材料——基核。基核可以从原有材料中提取获得，但同时也会消耗掉原有材料。",
+  
+  "tutorial.ship.deploy.title": "干员进驻与状态变化",
+  "tutorial.ship.deploy.content.1": "功能舱室至少要进驻1名干员才能正常运转，进驻的每个干员都可以提升舱室的生产效能。",
+  "tutorial.ship.deploy.content.2": "进驻在功能舱室的干员会随时间消耗心情，当心情耗尽后干员会自行前往中央环厅进行休息。",
+  "tutorial.ship.deploy.content.3": "休息期间将无法提供进驻效果，在干员心情回满后也会自动返回舱室进行工作。",
+  
+  "tutorial.ship.trust.title": "干员信赖度",
+  "tutorial.ship.trust.content.1": "提升干员信赖度，可以解锁更多天赋阵列和档案内容，会提升干员与管理员在帝江号上的互动效果。",
+  "tutorial.ship.trust.content.2": "与正在帝江号上活动的干员互动，可以与干员对话或送礼给干员。赠送符合干员偏好的礼物可提供更多的信赖。",
+  "tutorial.ship.trust.content.3": "进驻总控中枢的干员会随时间持续提升与管理员之间的信赖度，管理员不在帝江号时信赖度也会持续累积。",
+  
+  "tutorial.ship.contact.title": "干员联络台",
+  "tutorial.ship.contact.content.1": "想要快速找到某位干员，可在中央环厅的干员联络台处将其直接召集到身边。",
+  
+  "tutorial.ship.lounge.title": "会客室",
+  "tutorial.ship.lounge.content.1": "收集到的蚀刻章、干员履历和武器可放置在会客室中进行展示，供来访的好友参观。",
+  "tutorial.ship.lounge.content.2": "在访客终端可查看最近来访的好友信息及其参与的活动。",
+  "tutorial.ship.lounge.content.3": "可通过传送台前往好友飞船进行参观、助力、交流等活动，可获得信用奖励。",
+  
+  "tutorial.ship.clue.title": "线索收集",
+  "tutorial.ship.clue.content.1": "通过会客室情报区的线索板或总控中枢可打开线索收集界面，将干员进驻在会客室中即可随时间收集线索并获取信用奖励。",
+  
+  "tutorial.ship.display.title": "陈列品",
+  "tutorial.ship.display.content.1": "旅途中收集到的各类陈列品可以放置在行迹高塔中进行展示，陈列品没有实际的加成效果。",
+  
+  "tutorial.ship.stasis.title": "静滞核心",
+  "tutorial.ship.stasis.content.1": "前往帝江号静滞核心，触摸协议奇点，可以切换管理员的身份。",
+  
+  "tutorial.ship.credit.title": "信用获取",
+  "tutorial.ship.credit.content.1": "拜访好友飞船对其舱室进行生产助力可获取信用，还可通过线索收集、情报交流以及帮好友完成运送委托等更多方式获得信用。",
+  
+  "tutorial.ship.visit.title": "拜访好友",
+  "tutorial.ship.visit.content.1": "在好友飞船上可参观查看对方展示的蚀刻章、干员履历、武器以及陈列品等内容。",
+  "tutorial.ship.visit.content.2": "使用好友飞船上的物资调度终端，可查看对方的弹性需求物资价格，并以该价格出售自身的库存货品。",
+  "tutorial.ship.visit.content.3": "在访客终端界面中查看好友的舱室情况，可进行生产助力、情报交流等活动，可获得信用奖励。",
+  
+  "tutorial.ship.pending.title": "待建舱室",
+  "tutorial.ship.pending.content.1": "随着总控中枢等级的提升，帝江号中的预留区会逐步开放，为建造舱室提供更多可用的空间。",
+  
+  "tutorial.ship.upgrade.title": "舱室升级",
+  "tutorial.ship.upgrade.content.1": "总控中枢等级升级后可提升特定舱室的等级上限，升级这些舱室可提升进驻干员数量并解锁更多生产内容。",
+  "tutorial.ship.upgrade.content.2": "升级舱室所需的航天建材可在各地的资源回收站中定期收取获得。",
+  
+  "tutorial.battle.normal_attack.title": "普通攻击",
+  "tutorial.battle.normal_attack.content.1": "连续按下或按住攻击键，可以进行普通攻击连段。",
+  "tutorial.battle.normal_attack.content.2": "普通攻击是干员最基本的输出方式，可以对敌人造成物理伤害。",
+  
+  "tutorial.battle.heavy_attack.title": "重击",
+  "tutorial.battle.heavy_attack.content.1": "普通攻击的最后一段会进行强力一击，称为重击。",
+  "tutorial.battle.heavy_attack.content.2": "主控干员的重击会恢复技力，并累积失衡值。",
+  "tutorial.battle.heavy_attack.content.3": "重击的伤害比普通攻击更高，是重要的输出手段。",
+  
+  "tutorial.battle.dodge.title": "闪避",
+  "tutorial.battle.dodge.content.1": "可以通过冲刺来躲避敌人的攻击。冲刺不会打断普通攻击连段。",
+  "tutorial.battle.dodge.content.2": "在敌人攻击瞬间冲刺，会触发极限闪避，恢复少量技力。",
+  "tutorial.battle.dodge.content.3": "冲刺需要消耗体力，体力随时间恢复。多多收集醚质可以提升体力上限。",
+  
+  "tutorial.battle.sp.title": "技力",
+  "tutorial.battle.sp.content.1": "技力可以用于施放战技。",
+  "tutorial.battle.sp.content.2": "技力会随时间自动恢复，主控干员的重击命中也可以恢复技力。",
+  "tutorial.battle.sp.content.3": "合理管理技力是战斗中的关键，需要在关键时刻使用战技。",
+  
+  "tutorial.battle.skill_tactical.title": "技能 - 战技",
+  "tutorial.battle.skill_tactical.content.1": "干员可以消耗技力来施放战技。",
+  "tutorial.battle.skill_tactical.content.2": "战技没有冷却时间，可以根据战况合理选择要施放的战技。",
+  "tutorial.battle.skill_tactical.content.3": "不同干员的战技效果不同，有的偏向输出，有的偏向控制。",
+  
+  "tutorial.battle.skill_combo.title": "技能 - 连携技",
+  "tutorial.battle.skill_combo.content.1": "干员在满足一定条件时，可以发动自己的连携技。",
+  "tutorial.battle.skill_combo.content.2": "每个干员的连携技条件不同，了解每个干员的连携技条件是战斗的关键。",
+  "tutorial.battle.skill_combo.content.3": "施放连携技不需要技力，但施放后有一定冷却时间。",
+  
+  "tutorial.battle.skill_ultimate.title": "技能 - 终结技",
+  "tutorial.battle.skill_ultimate.content.1": "终结技能量充满时，长按技能键可以施放终结技，给敌人强力一击！",
+  "tutorial.battle.skill_ultimate.content.2": "施放战技时，全队获得等量的终结技能量。施放连携技时，施放者自身获得终结技能量。",
+  "tutorial.battle.skill_ultimate.content.3": "施放终结技需要消耗所有终结技能量，且施放后会进入短暂冷却时间。",
+  
+  "tutorial.battle.poise.title": "失衡值",
+  "tutorial.battle.poise.content.1": "大部分技能及主控干员的重击命中敌人时，会累积敌人的失衡值。",
+  "tutorial.battle.poise.content.2": "失衡值满时，敌人进入失衡状态，持续一段时间。期间敌人无法行动，受到的伤害增加。",
+  "tutorial.battle.poise.content.3": "如果敌人在很短时间内就进入失衡状态，失衡状态结束后的一段时间内对该敌人累积的失衡值会降低。",
+  
+  "tutorial.battle.poise_node.title": "失衡节点",
+  "tutorial.battle.poise_node.content.1": "部分强大的敌人存在失衡节点。",
+  "tutorial.battle.poise_node.content.2": "在失衡值满之前，只要失衡值累积到失衡节点，也可以打断敌人行动并让敌人短暂踉跄。",
+  
+  "tutorial.battle.execution.title": "处决",
+  "tutorial.battle.execution.content.1": "对处于失衡状态的敌人第一次使用普通攻击时，会处决该敌人。",
+  "tutorial.battle.execution.content.2": "处决会造成大量伤害并恢复一定技力。",
+  "tutorial.battle.execution.content.3": "处决是快速击败精英敌人的有效手段。",
+  
+  "tutorial.battle.lockon.title": "锁定",
+  "tutorial.battle.lockon.content.1": "按下锁定键，视角将锁定在目标身上。",
+  "tutorial.battle.lockon.content.2": "滑动鼠标滚轮可以切换锁定目标。再次按下锁定键会取消锁定。",
+  "tutorial.battle.lockon.content.3": "在设置中可以根据游玩习惯切换战斗相机修正和自动锁定设置。",
+  
+  "tutorial.battle.team.title": "小队作战",
+  "tutorial.battle.team.content.1": "主控干员以外的干员，会自动进行普通攻击。",
+  "tutorial.battle.team.content.2": "可以随时手动施放他们的战技、连携技和终结技。",
+  "tutorial.battle.team.content.3": "合理搭配小队编成和技能释放时机是战斗的关键。",
+  
+  "tutorial.battle.damage_type.title": "伤害类型",
+  "tutorial.battle.damage_type.content.1": "伤害分为物理伤害、法术伤害、超域伤害。",
+  "tutorial.battle.damage_type.content.2": "法术伤害又分为灼热伤害、电磁伤害、寒冷伤害、自然伤害。",
+  "tutorial.battle.damage_type.content.3": "不同伤害类型对不同敌人有不同的效果。",
+  
+  "tutorial.battle.enemy_charge.title": "敌人蓄力与打断",
+  "tutorial.battle.enemy_charge.content.1": "敌人施放一些技能时会进入蓄力状态，期间身上会有警示光圈。",
+  "tutorial.battle.enemy_charge.content.2": "此时使用技能对其造成伤害可以将其打断，敌人会停止行动并累积失衡值。",
+  "tutorial.battle.enemy_charge.content.3": "部分敌人在刚进入蓄力状态时，警示光圈为白色，此时无法打断。需要等到警示光圈变为红色后才能打断。",
+  
+  "tutorial.battle.break_defense.title": "破防",
+  "tutorial.battle.break_defense.content.1": "当敌人首次受到物理异常时，不会直接触发异常效果，而是进入破防状态。",
+  "tutorial.battle.break_defense.content.2": "破防状态可以被击飞和倒地叠加（最多4层），且会被猛击和碎甲消耗。",
+  "tutorial.battle.break_defense.content.3": "叠加破防层数后触发异常效果可以造成更多伤害。",
+  
+  "tutorial.battle.airborne.title": "物理异常 - 击飞",
+  "tutorial.battle.airborne.content.1": "带有击飞的技能会使敌人破防。如果敌人已经破防，则会真正触发击飞的异常效果。",
+  "tutorial.battle.airborne.content.2": "击飞效果：叠加一层破防（最多4层），造成物理伤害，累积一定失衡值，并使弱小的敌人浮空。",
+  "tutorial.battle.airborne.content.3": "一些技能带有强制击飞：无论敌人是否破防，直接触发击飞。",
+  
+  "tutorial.battle.knockdown.title": "物理异常 - 倒地",
+  "tutorial.battle.knockdown.content.1": "带有倒地的技能会使敌人破防。如果敌人已经破防，则会真正触发倒地的异常效果。",
+  "tutorial.battle.knockdown.content.2": "倒地效果：叠加一层破防（最多4层），造成物理伤害，累积一定失衡值，并将弱小的敌人击倒。",
+  "tutorial.battle.knockdown.content.3": "一些技能带有强制倒地：无论敌人是否破防，直接触发倒地。",
+  
+  "tutorial.battle.knockback.title": "物理异常 - 猛击",
+  "tutorial.battle.knockback.content.1": "带有猛击的技能会使敌人破防。如果敌人已经破防，则会真正触发猛击的异常效果。",
+  "tutorial.battle.knockback.content.2": "猛击效果：消耗目标所有破防层数，造成大量物理伤害。消耗的破防层数越多，伤害越高。",
+  "tutorial.battle.knockback.content.3": "先用击飞、倒地叠加破防层数，最后触发猛击可以打出大量伤害。",
+  
+  "tutorial.battle.breakarmor.title": "物理异常 - 碎甲",
+  "tutorial.battle.breakarmor.content.1": "带有碎甲的技能会使敌人破防。如果敌人已经破防，则会真正触发碎甲的异常效果。",
+  "tutorial.battle.breakarmor.content.2": "碎甲效果：消耗目标所有破防层数，造成物理伤害，使其在一段时间内受到的物理伤害提高。",
+  "tutorial.battle.breakarmor.content.3": "消耗的破防层数越多，伤害越高，持续时间越长。",
+  
+  "tutorial.battle.fire.title": "法术附着 - 灼热",
+  "tutorial.battle.fire.content.1": "一些技能会对敌人叠加灼热附着（最多4层）。",
+  "tutorial.battle.fire.content.2": "处于灼热附着状态的敌人再次被施加灼热附着时，会触发灼热爆发。",
+  "tutorial.battle.fire.content.3": "处于其他法术附着状态的敌人被施加灼热附着时，会触发燃烧。",
+  
+  "tutorial.battle.pulse.title": "法术附着 - 电磁",
+  "tutorial.battle.pulse.content.1": "一些技能会对敌人叠加电磁附着（最多4层）。",
+  "tutorial.battle.pulse.content.2": "处于电磁附着状态的敌人再次被施加电磁附着时，会触发电磁爆发。",
+  "tutorial.battle.pulse.content.3": "处于其他法术附着状态的敌人被施加电磁附着时，会触发导电。",
+  
+  "tutorial.battle.cold.title": "法术附着 - 寒冷",
+  "tutorial.battle.cold.content.1": "一些技能会对敌人叠加寒冷附着（最多4层）。",
+  "tutorial.battle.cold.content.2": "处于寒冷附着状态的敌人再次被施加寒冷附着时，会触发寒冷爆发。",
+  "tutorial.battle.cold.content.3": "处于其他法术附着状态的敌人被施加寒冷附着时，会触发冻结。",
+  
+  "tutorial.battle.nature.title": "法术附着 - 自然",
+  "tutorial.battle.nature.content.1": "一些技能会对敌人叠加自然附着（最多4层）。",
+  "tutorial.battle.nature.content.2": "处于自然附着状态的敌人再次被施加自然附着时，会触发自然爆发。",
+  "tutorial.battle.nature.content.3": "处于其他法术附着状态的敌人被施加自然附着时，会触发腐蚀。",
+  
+  "tutorial.battle.fire_outbreak.title": "法术爆发 - 灼热",
+  "tutorial.battle.fire_outbreak.content.1": "处于灼热附着状态的敌人再次被施加灼热附着时，会叠加一层灼热附着（最多4层），并受到灼热爆发。",
+  "tutorial.battle.fire_outbreak.content.2": "灼热爆发：短暂延迟后受到灼热伤害。",
+  
+  "tutorial.battle.pulse_outbreak.title": "法术爆发 - 电磁",
+  "tutorial.battle.pulse_outbreak.content.1": "处于电磁附着状态的敌人再次被施加电磁附着时，会叠加一层电磁附着（最多4层），并受到电磁爆发。",
+  "tutorial.battle.pulse_outbreak.content.2": "电磁爆发：短暂延迟后受到电磁伤害。",
+  
+  "tutorial.battle.cold_outbreak.title": "法术爆发 - 寒冷",
+  "tutorial.battle.cold_outbreak.content.1": "处于寒冷附着状态的敌人再次被施加寒冷附着时，会叠加一层寒冷附着（最多4层），并受到寒冷爆发。",
+  "tutorial.battle.cold_outbreak.content.2": "寒冷爆发：短暂延迟后受到寒冷伤害。",
+  
+  "tutorial.battle.nature_outbreak.title": "法术爆发 - 自然",
+  "tutorial.battle.nature_outbreak.content.1": "处于自然附着状态的敌人再次被施加自然附着时，会叠加一层自然附着（最多4层），并受到自然爆发。",
+  "tutorial.battle.nature_outbreak.content.2": "自然爆发：短暂延迟后受到自然伤害。",
+  
+  "tutorial.battle.combust.title": "法术异常 - 燃烧",
+  "tutorial.battle.combust.content.1": "处于其他法术附着状态的敌人再被施加灼热附着时，会消耗所有法术附着，受到一次初始灼热伤害，并进入燃烧状态。",
+  "tutorial.battle.combust.content.2": "燃烧状态下，敌人每秒受到灼热属性的持续伤害，伤害量基于触发燃烧的干员的攻击力。",
+  "tutorial.battle.combust.content.3": "消耗的法术附着层数越多，初始伤害和燃烧的伤害越高。",
+  
+  "tutorial.battle.conduct.title": "法术异常 - 导电",
+  "tutorial.battle.conduct.content.1": "处于其他法术附着状态的敌人再被施加电磁附着时，会消耗所有法术附着，受到一次初始电磁伤害，并进入导电状态。",
+  "tutorial.battle.conduct.content.2": "导电状态下，敌人受到的法术伤害会提高。",
+  "tutorial.battle.conduct.content.3": "消耗的法术附着层数越多，初始伤害越高，导电持续时间越长。",
+  
+  "tutorial.battle.freeze.title": "法术异常 - 冻结",
+  "tutorial.battle.freeze.content.1": "处于其他法术附着状态的敌人再被施加寒冷附着时，会消耗所有法术附着，受到一次初始寒冷伤害，并进入冻结状态。",
+  "tutorial.battle.freeze.content.2": "冻结状态下，弱小的敌人无法行动。",
+  "tutorial.battle.freeze.content.3": "对处于冻结状态的敌人施加破防或物理异常时会触发碎冰，造成大量物理伤害。",
+  
+  "tutorial.battle.corrode.title": "法术异常 - 腐蚀",
+  "tutorial.battle.corrode.content.1": "处于其他法术附着状态的敌人再被施加自然附着时，会消耗所有法术附着，受到一次初始自然伤害，并进入腐蚀状态。",
+  "tutorial.battle.corrode.content.2": "腐蚀状态：一段时间内全属性抗性逐渐下降，该效果存在上限。",
+  "tutorial.battle.corrode.content.3": "刷新腐蚀状态时，会维持之前的抗性下降。",
+  
+  "tutorial.battle.abnormal_level.title": "异常等级",
+  "tutorial.battle.abnormal_level.content.1": "异常等级等于触发物理异常或法术异常时消耗的破防或法术附着层数（最高4级）。",
+  "tutorial.battle.abnormal_level.content.2": "异常等级越高，物理异常和法术异常的效果就越强。",
+  
+  "tutorial.battle.operator_burn.title": "干员受到燃烧",
+  "tutorial.battle.operator_burn.content.1": "一些敌人的技能会给干员施加灼热附着。达到4层时，干员会进入燃烧状态。",
+  "tutorial.battle.operator_burn.content.2": "燃烧状态：一段时间内持续受到无视防御力的灼热伤害。",
+  
+  "tutorial.battle.operator_conduct.title": "干员受到导电",
+  "tutorial.battle.operator_conduct.content.1": "一些敌人的技能会给干员施加电磁附着。达到4层时，干员会进入导电状态。",
+  "tutorial.battle.operator_conduct.content.2": "导电状态：短暂眩晕，且一段时间内受到的法术伤害提高。",
+  
+  "tutorial.battle.operator_freeze.title": "干员受到冻结",
+  "tutorial.battle.operator_freeze.content.1": "一些敌人的技能会给干员施加寒冷附着。达到4层时，干员会进入冻结状态。",
+  "tutorial.battle.operator_freeze.content.2": "冻结状态：一段时间内无法行动。",
+  
+  "tutorial.battle.operator_corrode.title": "干员受到腐蚀",
+  "tutorial.battle.operator_corrode.content.1": "一些敌人的技能会给干员施加自然附着。达到4层时，干员会进入腐蚀状态。",
+  "tutorial.battle.operator_corrode.content.2": "腐蚀状态：一段时间内无法冲刺，且移动速度降低。",
+  
+  "tutorial.battle.shield.title": "护盾",
+  "tutorial.battle.shield.content.1": "护盾可以在持续时间内吸收伤害。",
+  "tutorial.battle.shield.content.2": "部分护盾只会吸收特定类型的伤害。",
+  
+  "tutorial.battle.weak.title": "虚弱",
+  "tutorial.battle.weak.content.1": "一定时间内目标造成的伤害降低。",
+  "tutorial.battle.weak.content.2": "数值代表降低的幅度，同类效果会以非线性方式叠加。",
+  
+  "tutorial.battle.shelter.title": "庇护",
+  "tutorial.battle.shelter.content.1": "一定时间内目标受到的所有伤害降低。",
+  "tutorial.battle.shelter.content.2": "数值代表降低的幅度，同类效果会取效果最高值。",
+  
+  "tutorial.battle.vulnerable.title": "脆弱",
+  "tutorial.battle.vulnerable.content.1": "一定时间内目标受到的特定属性的伤害提高。",
+  "tutorial.battle.vulnerable.content.2": "数值代表提高的幅度，同类效果可以叠加。",
+  
+  "tutorial.battle.haste.title": "加速",
+  "tutorial.battle.haste.content.1": "一定时间内目标的移动速度提高。",
+  "tutorial.battle.haste.content.2": "数值代表提高的幅度，同类效果可以叠加，直到达到上限。",
+  
+  "tutorial.battle.slow.title": "缓速",
+  "tutorial.battle.slow.content.1": "一定时间内目标的移动速度降低。",
+  "tutorial.battle.slow.content.2": "数值代表降低的幅度，同类效果会取效果最高值。",
+  
+  "tutorial.battle.amplify.title": "增幅",
+  "tutorial.battle.amplify.content.1": "一定时间内目标造成的特定属性的伤害提高。",
+  "tutorial.battle.amplify.content.2": "数值代表提高的幅度，同类效果可以叠加。",
+  
+  "tutorial.battle.combo.title": "连击",
+  "tutorial.battle.combo.content.1": "全队的下个战技或终结技的伤害提高，对战技的提高幅度更大，触发后效果清空。",
+  "tutorial.battle.combo.content.2": "同类效果可以叠加（最多4层），但效果有衰减。",
+  
+  "tutorial.battle.purify.title": "净化",
+  "tutorial.battle.purify.content.1": "清除干员的特定异常状态。",
+  "tutorial.battle.purify.content.2": "在受到异常状态影响时，使用净化可以快速解除控制。",
+  
+  "tutorial.battle.refund.title": "返还技力",
+  "tutorial.battle.refund.content.1": "消耗技力后，满足一定条件时，重新获得的一部分技力。",
+  "tutorial.battle.refund.content.2": "返还技力并不算作恢复技力，不会触发恢复技力时触发的效果，且这部分技力消耗时不会获得终结技能量。",
+  
+  "tutorial.battle.consume.title": "状态消耗",
+  "tutorial.battle.consume.content.1": "状态以特殊的方式提前结束，如猛击消耗破防。",
+  "tutorial.battle.consume.content.2": "合理利用状态消耗可以在关键时刻打出更高伤害。",
+  
+  "tutorial.battle.damage_reduce.title": "伤害受到减免",
+  "tutorial.battle.damage_reduce.content.1": "一定时间内目标受到的所有伤害降低。",
+  "tutorial.battle.damage_reduce.content.2": "数值代表降低的幅度，同类效果会取效果最高值。",
+  
+  "tutorial.industry.system.title": "集成工业系统",
+  "tutorial.industry.system.content.1": "集成工业系统是终末地工业掌握的关键核心技术之一。",
+  "tutorial.industry.system.content.2": "借助集成工业系统，能够搭建一套功能完整的自动化生产线，生产各种材料，以制造装备、战术物品、工业设备，及各类工业产物。",
+  
+  "tutorial.industry.core.title": "协议核心",
+  "tutorial.industry.core.content.1": "协议核心是集成工业系统的中枢设备，承担了诸多功能，是进行工业建设的核心。在协议核心所在的集成核心区域内，可以进行仓储管理。",
+  "tutorial.industry.core.content.2": "终末地工业只能使用协议核心供电，来构建当前地区唯一的电力网络。",
+  "tutorial.industry.core.content.3": "在集成核心区域内和协议传送点附近，仓库与背包是连通的。可同时打开背包与仓库，进行仓储管理。",
+  
+  "tutorial.industry.sub_core.title": "次级核心",
+  "tutorial.industry.sub_core.content.1": "次级核心拥有与协议核心类似的功能：不仅可作为协议传送点，也可为在其集成核心区域内的供电桩自动供电。",
+  
+  "tutorial.industry.mode.title": "工业模式",
+  "tutorial.industry.mode.content.1": "只有在工业模式下可以进行设备建造。工业模式下，启用专用于设备的快捷栏，将设备拖入快捷栏后，使用对应快捷键即可放置设备。",
+  
+  "tutorial.industry.relay.title": "中继器与电力运输",
+  "tutorial.industry.relay.content.1": "中继器是运输电力的重要连接设备。电力可通过中继器运输至其他的中继器、供电桩以及供电终端，使其接入电网。",
+  "tutorial.industry.relay.content.2": "协议核心是电力的来源。只有从协议核心运输电力至中继器后，该中继器和与其连接的设备才能接入电网。",
+  "tutorial.industry.relay.content.3": "在集成核心区域外，中继器无法为设备直接供电，需要通过供电桩来为设备供电。",
+  
+  "tutorial.industry.relay_charge.title": "中继器供电",
+  "tutorial.industry.relay_charge.content.1": "在完成工业技术的研究后，中继器现在也能够进行小范围供电，在野外能够更方便地为设备提供电力。",
+  
+  "tutorial.industry.pole.title": "供电桩与设备供电",
+  "tutorial.industry.pole.content.1": "大部分设备都需要使用供电桩供电，才能开始工作。只要将设备放置在已接入电网的供电桩的供电范围内，即可完成供电。",
+  "tutorial.industry.pole.content.2": "供电桩只要放置在协议核心的集成核心区域内，就会自动接入电网，为其供电范围内的设备供电。",
+  
+  "tutorial.industry.pole_transfer.title": "供电桩输电",
+  "tutorial.industry.pole_transfer.content.1": "在完成工业技术的研究后，供电桩也能够进行电力运输，从而更方便的完成供电设备之间的电路连接。",
+  "tutorial.industry.pole_transfer.content.2": "在高度不足、无法放置中继器的位置，可以尝试使用供电桩继续进行电力运输。",
+  
+  "tutorial.industry.craft.title": "设备制造",
+  "tutorial.industry.craft.content.1": "集成工业系统的所有工业设备都由协议核心制造。制造设备需要对应的设备模板，可通过工业发展规划研究工业技术获取。",
+  
+  "tutorial.industry.place.title": "设备放置与设备列表",
+  "tutorial.industry.place.content.1": "进行建设工作时，可选中背包仓库中的设备进行放置。也可以将背包仓库中的设备拖入快捷栏，使用对应快捷键进入建造。",
+  "tutorial.industry.place.content.2": "可以在设备列表中查找并快速放置已有的设备。当设备列表中的设备数量不足时，可以直接进行设备制造。",
+  
+  "tutorial.industry.share.title": "共享设备",
+  "tutorial.industry.share.content.1": "在探索进行到一定阶段后，塔卫二中会出现来自他人的共享设备。可便捷地使用这些设备。",
+  "tutorial.industry.share.content.2": "共享设备的稳定度会随时间降低，稳定度归零后即会消失。维护共享设备可以提升其稳定度，延长存在时间。",
+  "tutorial.industry.share.content.3": "可以在共享设备的来源详情处添加其他玩家为好友。好友间还可以分享共享设备。",
+  "tutorial.industry.share.content.4": "塔卫二中存在一些由终末地工业为验证协议技术投送的实验设备，可作为共享设备使用，但无法添加好友。",
+  
+  "tutorial.industry.move.title": "设备移动与收纳",
+  "tutorial.industry.move.content.1": "打开设备的操作面板后，使用移动按键，可以重新摆放设备的位置。并且可以旋转设备，调整端口方向。传送带不可以移动。",
+  "tutorial.industry.move.content.2": "打开设备的操作面板后，可以使用收纳按键，将设备收纳回背包或仓库。",
+  
+  "tutorial.industry.pack.title": "收纳模式",
+  "tutorial.industry.pack.content.1": "工业模式下，可进入收纳模式。收纳模式下，可快速收纳周围选中的设备，非常便捷。",
+  
+  "tutorial.industry.aerial.title": "俯瞰模式",
+  "tutorial.industry.aerial.content.1": "在工业模式下，可进入俯瞰模式。在俯瞰模式下，干员会保持原位置不动，视角被固定为俯瞰视角。能够更容易看清集成核心区域的全貌，方便进行复杂的产线建设。",
+  "tutorial.industry.aerial.content.2": "在俯瞰模式下，可对复数个设备、物流设施进行批量框选操作。在批量框选状态中，可以对选中的设备进行复制、移动、保存蓝图和拆除等操作。",
+  
+  "tutorial.industry.blueprint.title": "蓝图",
+  "tutorial.industry.blueprint.content.1": "蓝图是用于快速布置集成工业设备的工具。使用蓝图可以快速将成型的设备布局建造在集成核心区域内。",
+  "tutorial.industry.blueprint.content.2": "在完成部分模拟空间后，可获得对应产线的系统蓝图。使用系统蓝图可帮助快速搭建产线。",
+  "tutorial.industry.blueprint.content.3": "好友间可以通过好友沟通互相分享蓝图并保存。也可以将蓝图生成分享码，并通过输入蓝图分享码来导入蓝图。",
+  "tutorial.industry.blueprint.content.4": "在放置蓝图时，如果当前拥有设备不足，允许先以待建造组形式放置，后续提交欠缺设备全部补足后，可一次性转化为正式设备。",
+  
+  "tutorial.industry.recipe_process.title": "设备加工",
+  "tutorial.industry.recipe_process.content.1": "可将背包或仓库中的物品拖入设备，如果该设备存在对应配方，就会正常工作。每台设备只能同时进行一种配方的生产。",
+  "tutorial.industry.recipe_process.content.2": "设备完成加工后，可以将产物收取回背包或仓库中。",
+  
+  "tutorial.industry.recipe_list.title": "设备配方",
+  "tutorial.industry.recipe_list.content.1": "生产设备可有多种生产配方。可以在设备操作面板查看该设备当前可生产的所有配方。只要放入的物品满足设备能够生产的任一配方，设备就会开始生产。",
+  
+  "tutorial.industry.recipe_fix.title": "配方固定",
+  "tutorial.industry.recipe_fix.content.1": "通过配方固定功能将配方固定在主界面，在工厂区域内即可在主界面查看已固定的配方。选择固定的配方中的道具，可以查看道具详情和进行配方跳转，跳转后通过返回按钮可以返回跳转前的配方。",
+  
+  "tutorial.industry.input_output.title": "输入口与取货口",
+  "tutorial.industry.input_output.content.1": "协议核心、次级核心与大部分生产设备都具有输入口与取货口。将传送带从取货口连出，即可从取货口输出货物；将传送带连入输入口，即可将货物输入设备或仓库。",
+  "tutorial.industry.input_output.content.2": "协议核心、次级核心和仓库是相连的，在取货口选定物品后，这个取货口将试图向外运输仓库中的选定物品。",
+  
+  "tutorial.industry.conveyor.title": "传送带",
+  "tutorial.industry.conveyor.content.1": "传送带是一种基础物流设备，作用是在设备间运输各种材料，只限定在集成核心区域中才可以建设传送带。",
+  "tutorial.industry.conveyor.content.2": "在集成核心区域进入传送带模式后，可开始放置传送带。选择地面或任意拥有输出输入口设备的输出输入口，可以规划出传送带的方向和路线。",
+  "tutorial.industry.conveyor.content.3": "放置传送带时，设备的输入口与取货口的物流方向会用明显的箭头标出。传送带的起点必须是设备或者已放置的传送带。",
+  "tutorial.industry.conveyor.content.4": "工业设备界面上也可查看传送带的物流信息。左侧表示设备的输入口以及传送带自动输入的材料情况。右侧表示设备的取货口以及传送带自动输出的产物情况。",
+  "tutorial.industry.conveyor.content.5": "当出现阻塞情况时，物品将停止输入设备或从设备输出，设备界面下方会出现阻塞警示。",
+  
+  "tutorial.industry.plan.title": "工业发展规划",
+  "tutorial.industry.plan.content.1": "工业发展规划详细地展示了工业技术的发展路线。每个节点代表一项工业技术。",
+  "tutorial.industry.plan.content.2": "工业发展规划共分为三期计划。只有推进主线任务获得拓展核心后，才可开启下一期计划。",
+  "tutorial.industry.plan.content.3": "可以在工业发展规划查看工业技术的相关教学。",
+  
+  "tutorial.industry.wuling.title": "武陵工业计划",
+  "tutorial.industry.wuling.content.1": "在武陵地区，可切换至武陵工业计划，发展新的工业技术。在武陵，仍然可以收集协议采录桩进行武陵工业点数的获取。",
+  
+  "tutorial.industry.record.title": "协议采录桩",
+  "tutorial.industry.record.content.1": "塔卫二分布着很多个协议采录桩。靠近并交互后，即可获得工业点数。",
+  "tutorial.industry.record.content.2": "协议采录桩已经被标记在了地图中，可以通过地图标记来定位协议采录桩。",
+  
+  "tutorial.industry.simulation.title": "模拟空间",
+  "tutorial.industry.simulation.content.1": "模拟空间用于模拟集成工业系统的不同使用场景。可在行动手册或工业发展规划中进入。完成后，还可获得对应的系统蓝图。",
+  
+  "tutorial.industry.expand.title": "扩张管理系统",
+  "tutorial.industry.expand.content.1": "每个集成核心区域都可以进行升级，靠近区域附近的集成管家，可以进入升级界面。",
+  "tutorial.industry.expand.content.2": "可以消耗地区的调度券来升级集成核心区域，升级后区域面积将会扩大，还会有其他功能随着探索进度而解锁。",
+  
+  "tutorial.industry.limit.title": "协议容量限制",
+  "tutorial.industry.limit.content.1": "每个地区设有独立的协议容量上限。在集成核心区域外放置设备会消耗协议容量。不同类型的设备，消耗的协议容量也会有所不同。当某个地区的协议容量达到上限时，该地区将无法放置新的设备。",
+  
+  "tutorial.industry.miner.title": "矿机",
+  "tutorial.industry.miner.content.1": "矿机是用来开采矿物的设备，只能放置在矿点上。不同矿机能够开采的矿物种类也不同。低级矿机无法开采高级矿物。",
+  
+  "tutorial.industry.miner_portable.title": "便携源石矿机",
+  "tutorial.industry.miner_portable.content.1": "便携源石矿机可以使用采集的源石能源自行运作。不需要接入电网即可持续采集源矿。",
+  "tutorial.industry.miner_portable.content.2": "请记得定期返回便携源石矿机处，手动收取已采集的源矿。当源矿的采集数量达到矿机的储存上限时，便携源石矿机将停止采集工作。",
+  
+  "tutorial.industry.miner_elec.title": "电驱矿机",
+  "tutorial.industry.miner_elec.content.1": "电驱矿机能采集更高级的矿物，不过需要通电才能工作。可使用供电桩为其供电。",
+  
+  "tutorial.industry.miner_elec2.title": "二型电驱矿机",
+  "tutorial.industry.miner_elec2.content.1": "二型电驱矿机能够采集更高等级的矿物，但需要更稳定的电力供应。",
+  
+  "tutorial.industry.miner_water.title": "水驱矿机",
+  "tutorial.industry.miner_water.content.1": "水驱矿机利用水资源进行开采，适合在水源充足的区域使用。",
+  
+  "tutorial.industry.smelter.title": "赤铜矿",
+  "tutorial.industry.smelter.content.1": "赤铜矿是用于冶炼的基础矿物之一。",
+  
+  "tutorial.industry.refinery.title": "精炼炉",
+  "tutorial.industry.refinery.content.1": "精炼炉用于将原始矿石冶炼成金属锭。是工业生产中的基础加工设备。",
+  
+  "tutorial.industry.refinery_liquid.title": "精炼炉 - 液体模式",
+  "tutorial.industry.refinery_liquid.content.1": "精炼炉可以切换至液体模式，用于处理液体原料进行冶炼。",
+  
+  "tutorial.industry.crusher.title": "粉碎机",
+  "tutorial.industry.crusher.content.1": "粉碎机用于将大块原料粉碎成小块，便于后续加工。",
+  
+  "tutorial.industry.equipment_maker.title": "装备原件机",
+  "tutorial.industry.equipment_maker.content.1": "装备原件机用于制造装备的原件，是制作装备的必备设备。",
+  
+  "tutorial.industry.accessory_maker.title": "配件机",
+  "tutorial.industry.accessory_maker.content.1": "配件机用于制造各种配件，扩展干员的作战能力。",
+  
+  "tutorial.industry.molder.title": "塑形机",
+  "tutorial.industry.molder.content.1": "塑形机用于将原料塑造成特定形状，是精密制造的基础设备。",
+  
+  "tutorial.industry.filler.title": "灌装机",
+  "tutorial.industry.filler.content.1": "灌装机用于将液体原料灌装到容器中，便于运输和使用。",
+  
+  "tutorial.industry.filler_liquid.title": "灌装机 - 液体模式",
+  "tutorial.industry.filler_liquid.content.1": "灌装机在液体模式下可以处理更大容量的液体灌装任务。",
+  
+  "tutorial.industry.encapsulator.title": "封装机",
+  "tutorial.industry.encapsulator.content.1": "封装机用于将产品进行封装，保护物品并便于储存。",
+  
+  "tutorial.industry.thermal.title": "热能池",
+  "tutorial.industry.thermal.content.1": "热能池用于储存热能，可以在需要时释放热能供给设备使用。",
+  
+  "tutorial.industry.power_fail.title": "协议核心存电耗尽的应对方式",
+  "tutorial.industry.power_fail.content.1": "当协议核心存电耗尽时，需要及时补充电力。可以使用中继器从其他通电的中继器传输电力，或者使用便携电源设备应急。",
+  
+  "tutorial.industry.planter.title": "种植机",
+  "tutorial.industry.planter.content.1": "种植机用于自动化种植作物，是农业生产的核心设备。",
+  
+  "tutorial.industry.planter_liquid.title": "种植机 - 液体模式",
+  "tutorial.industry.planter_liquid.content.1": "种植机在液体模式下可以更高效地利用液体肥料进行种植。",
+  
+  "tutorial.industry.seed_collector.title": "采种机",
+  "tutorial.industry.seed_collector.content.1": "采种机用于自动采集种子，为下一轮种植做准备。",
+  
+  "tutorial.industry.grinder.title": "研磨机",
+  "tutorial.industry.grinder.content.1": "研磨机用于将原料研磨成粉末状，是精细加工的必备设备。",
+  
+  "tutorial.industry.item_input.title": "物品准入口",
+  "tutorial.industry.item_input.content.1": "物品准入口用于控制物品的输入，确保物品能够正确进入生产流程。",
+  
+  "tutorial.industry.storage_line.title": "仓库存取线",
+  "tutorial.industry.storage_line.content.1": "仓库存取线用于连接仓库和其他设备，实现物品的自动存取。",
+  
+  "tutorial.industry.splitter.title": "分流器",
+  "tutorial.industry.splitter.content.1": "分流器用于将物品分开，发送到不同的目的地。",
+  
+  "tutorial.industry.bridge.title": "物流桥",
+  "tutorial.industry.bridge.content.1": "物流桥用于跨越障碍物连接两个区域的传送带系统。",
+  
+  "tutorial.industry.merger.title": "汇流器",
+  "tutorial.industry.merger.content.1": "汇流器用于将多个物流线路的物品汇合到一起。",
+  
+  "tutorial.industry.storage_box.title": "协议储存箱",
+  "tutorial.industry.storage_box.content.1": "协议储存箱用于临时储存物品，可以缓解物流压力。",
+  
+  "tutorial.industry.message_beacon.title": "留言信标",
+  "tutorial.industry.message_beacon.content.1": "留言信标用于在工业区域留下信息，方便团队协作。",
+  
+  "tutorial.industry.easy_storage.title": "便捷存取站",
+  "tutorial.industry.easy_storage.content.1": "便捷存取站可以快速存取常用物品，提高工作效率。",
+  
+  "tutorial.industry.rope_holder.title": "滑索架",
+  "tutorial.industry.rope_holder.content.1": "滑索架用于搭建滑索系统，实现物品的快速运输。",
+  
+  "tutorial.industry.rope_long.title": "长距滑索架",
+  "tutorial.industry.rope_long.content.1": "长距滑索架可以跨越更远的距离，适合大型工业区域的物流需求。",
+  
+  "tutorial.industry.combat_device.title": "作战设备",
+  "tutorial.industry.combat_device.content.1": "作战设备是用于保护工业区域和协助战斗的防御设施。",
+  
+  "tutorial.industry.combat_charge.title": "作战设备充能",
+  "tutorial.industry.combat_charge.content.1": "作战设备需要消耗能量进行战斗，需要确保电力供应稳定。",
+  
+  "tutorial.industry.medic_tower.title": "医疗塔",
+  "tutorial.industry.medic_tower.content.1": "医疗塔可以为周围的干员提供持续的生命恢复。",
+  
+  "tutorial.industry.grenade_tower.title": "榴弹塔",
+  "tutorial.industry.grenade_tower.content.1": "榴弹塔可以发射榴弹攻击范围内的敌人，造成范围伤害。",
+  
+  "tutorial.industry.ray_tower.title": "射线塔",
+  "tutorial.industry.ray_tower.content.1": "射线塔可以发射射线攻击直线上的敌人。",
+  
+  "tutorial.industry.ray_tower_adv.title": "高能射线塔",
+  "tutorial.industry.ray_tower_adv.content.1": "高能射线塔的射线更加强力，可以造成更高的伤害。",
+  
+  "tutorial.industry.cold_tower.title": "液氮塔",
+  "tutorial.industry.cold_tower.content.1": "液氮塔可以喷射液氮攻击敌人，有概率使敌人冻结。",
+  
+  "tutorial.industry.gun_tower.title": "扩装铳械塔",
+  "tutorial.industry.gun_tower.content.1": "扩装铳械塔装备了重型射击武器，攻击速度快且精准。",
+  
+  "tutorial.industry.sonic_tower.title": "全向声波塔",
+  "tutorial.industry.sonic_tower.content.1": "全向声波塔可以向四周发射声波攻击，对周围所有敌人造成伤害。",
+  
+  "tutorial.industry.surge_tower.title": "电涌塔",
+  "tutorial.industry.surge_tower.content.1": "电涌塔可以释放电涌攻击，有概率使敌人导电。",
+  
+  "tutorial.industry.sentinel_tower.title": "哨戒塔",
+  "tutorial.industry.sentinel_tower.content.1": "哨戒塔可以自动警戒并攻击进入其范围的敌人。",
+  
+  "tutorial.industry.grenade_tower_adv.title": "高爆榴弹塔",
+  "tutorial.industry.grenade_tower_adv.content.1": "高爆榴弹塔发射的高爆榴弹可以造成更大的爆炸范围和伤害。",
+  
+  "tutorial.industry.poison_tower.title": "毒沼MK-Ⅰ",
+  "tutorial.industry.poison_tower.content.1": "毒沼MK-Ⅰ可以释放毒沼，使敌人中毒并持续受到伤害。",
+  
+  "tutorial.industry.torrent_tower.title": "激流塔",
+  "tutorial.industry.torrent_tower.content.1": "激流塔可以喷射激流攻击敌人，并有概率将敌人冲走。",
+  
+  "tutorial.industry.melter.title": "AF1熔甲者",
+  "tutorial.industry.melter.content.1": "AF1熔甲者可以发射熔甲射线，降低敌人的护甲。",
+  
+  "tutorial.industry.mortar.title": "重锤迫击炮",
+  "tutorial.industry.mortar.content.1": "重锤迫击炮可以发射重型炮弹，对目标区域造成毁灭性打击。",
+  
+  "tutorial.industry.acid.title": "酸洗MK-Ⅰ",
+  "tutorial.industry.acid.content.1": "酸洗MK-Ⅰ可以喷射酸性液体，腐蚀敌人的护甲。",
+  
+  "tutorial.industry.region_storage.title": "地区仓库",
+  "tutorial.industry.region_storage.content.1": "地区仓库可以储存大量物品，供整个地区使用。",
+  
+  "tutorial.industry.cross_region.title": "跨地区传输",
+  "tutorial.industry.cross_region.content.1": "跨地区传输可以将物品在不同地区之间传输。",
+  
+  "tutorial.industry.pipe.title": "管道",
+  "tutorial.industry.pipe.content.1": "管道用于传输液体或气体，是流体工业的重要组成部分。",
+  
+  "tutorial.industry.pipe_logistics.title": "管道物流设备",
+  "tutorial.industry.pipe_logistics.content.1": "管道物流设备通过管道传输物品，实现自动化物流。",
+  
+  "tutorial.industry.hidden_pipe.title": "暗管",
+  "tutorial.industry.hidden_pipe.content.1": "暗管是隐藏在地面下的管道，不影响地面美观。",
+  
+  "tutorial.industry.hidden_pipe_multi.title": "多口暗管",
+  "tutorial.industry.hidden_pipe_multi.content.1": "多口暗管有多个连接口，可以连接多个设备。",
+  
+  "tutorial.industry.tank.title": "储液罐",
+  "tutorial.industry.tank.content.1": "储液罐用于储存液体，可以平衡液体供应。",
+  
+  "tutorial.industry.pump.title": "水泵",
+  "tutorial.industry.pump.content.1": "水泵用于抽取液体，供应给其他设备使用。",
+  
+  "tutorial.industry.pump_acid.title": "二型耐酸水泵",
+  "tutorial.industry.pump_acid.content.1": "二型耐酸水泵可以抽取酸性液体，适用于化工生产。",
+  
+  "tutorial.industry.sediment.title": "沉积酸",
+  "tutorial.industry.sediment.content.1": "沉积酸是工业生产过程中产生的副产品，需要特殊处理。",
+  
+  "tutorial.industry.feeder.title": "给水器",
+  "tutorial.industry.feeder.content.1": "给水器用于向设备供应水资源。",
+  
+  "tutorial.industry.xirong_pole.title": "息壤供电桩",
+  "tutorial.industry.xirong_pole.content.1": "息壤供电桩是利用息壤技术的新型供电设备，可以更高效地供电。",
+  
+  "tutorial.industry.xirong_relay.title": "息壤中继器",
+  "tutorial.industry.xirong_relay.content.1": "息壤中继器结合了息壤技术，可以提供更稳定的电力传输。",
+  
+  "tutorial.industry.furnace.title": "天有洪炉",
+  "tutorial.industry.furnace.content.1": "天有洪炉是高级冶炼设备，可以冶炼稀有金属。",
+  
+  "tutorial.industry.heavy_xirong.title": "重息壤",
+  "tutorial.industry.heavy_xirong.content.1": "重息壤是息壤的强化版本，可以储存更多能量。",
+  
+  "tutorial.industry.disassembler.title": "拆解机",
+  "tutorial.industry.disassembler.content.1": "拆解机可以将废弃物品拆解，回收有价值的材料。",
+  
+  "tutorial.industry.wuling_storage_line.title": "武陵仓库存取线",
+  "tutorial.industry.wuling_storage_line.content.1": "武陵仓库存取线是武陵地区特有的仓储设备。",
+  
+  "tutorial.industry.reactor.title": "反应池",
+  "tutorial.industry.reactor.content.1": "反应池用于进行化学反应，是化工生产的核心设备。",
+  
+  "tutorial.industry.reactor_cache.title": "反应池 - 缓存扩展",
+  "tutorial.industry.reactor_cache.content.1": "反应池的缓存扩展可以增加反应物的储存量。",
+  
+  "tutorial.industry.reactor_expand.title": "扩容反应池",
+  "tutorial.industry.reactor_expand.content.1": "扩容反应池可以处理更大规模的化学反应。",
+  
+  "tutorial.industry.sprinkler.title": "洒水机",
+  "tutorial.industry.sprinkler.content.1": "洒水机用于自动浇水，是农业自动化的重要设备。",
+  
+  "tutorial.industry.waste.title": "废水处理机",
+  "tutorial.industry.waste.content.1": "废水处理机用于处理工业废水，减少环境污染。",
+  
+  "tutorial.industry.purifier.title": "提纯机",
+  "tutorial.industry.purifier.content.1": "提纯机用于提纯液体原料，提高产品纯度。",
+  
+  "tutorial.industry.clean_node.title": "净水节点",
+  "tutorial.industry.clean_node.content.1": "净水节点可以净化污水，生产清洁水。",
+  
+  "tutorial.industry.clean_node_upgrade.title": "升级后的净水节点",
+  "tutorial.industry.clean_node_upgrade.content.1": "升级后的净水节点效率更高，可以处理更大容量的污水。",
+  
+  "tutorial.industry.shoudun_recipe.title": "首墩等区域的装备配方",
+  "tutorial.industry.shoudun_recipe.content.1": "首墩等区域有特殊的装备配方，可以制作独特的装备。",
+  
+  "tutorial.industry.decor.title": "装饰物品",
+  "tutorial.industry.decor.content.1": "装饰物品用于美化工业区域，不影响生产功能。",
+  
+  "tutorial.explore.waypoint.title": "协议传送点",
+  "tutorial.explore.waypoint.content.1": "激活协议传送点后，即可使用该节点的各项功能。可使用休整功能，将编队中的干员生命值回满，并将失去联系的干员恢复联系。",
+  "tutorial.explore.waypoint.content.2": "在协议传送点附近的安全区范围内，可使用仓储管理功能，将背包中暂时用不到的物品存放至仓库，以获得更大的背包容量。",
+  
+  "tutorial.explore.ether.title": "醚质",
+  "tutorial.explore.ether.content.1": "在野外探索时，有时会发现闪烁着奇异光芒的物体——醚质。队友有时会发现野外醚质的具体位置，并给出提示。",
+  "tutorial.explore.ether.content.2": "活性醚质是一种特殊醚质，具备不同的活性化特征。有的会自主移动；有的则善于隐蔽——需要通过扫描才能确认他们的位置。",
+  "tutorial.explore.ether.content.3": "将醚质提交到协议传送点处，可获得探索有帮助的道具，增加体力上限。",
+  
+  "tutorial.explore.collect.title": "采集资源",
+  "tutorial.explore.collect.content.1": "塔卫二分布着众多可被采集的资源，有些可以直接采集，有些则需要攻击后才能够采集。",
+  
+  "tutorial.explore.ore.title": "矿石",
+  "tutorial.explore.ore.content.1": "矿石是塔卫二广泛分布的重要资源，需要攻击才能够采集。队友会协助攻击矿石。",
+  "tutorial.explore.ore.content.2": "矿石具备多种用途，可以为集成工业的发展提供支持，也可以在加工后为探索提供助力。",
+  
+  "tutorial.explore.scan.title": "便捷工具 - 扫描",
+  "tutorial.explore.scan.content.1": "在探索中，可使用扫描功能进行扫描，获得周围事物的信息。",
+  "tutorial.explore.scan.content.2": "普通可交互物会被标记为蓝色，任务相关的物品或信息会被标记为黄色。",
+  "tutorial.explore.scan.content.3": "扫描采集物或矿点时，可发现被扫描的采集物或矿点的规模等级。",
+  
+  "tutorial.explore.camera.title": "便捷工具 - 拍照",
+  "tutorial.explore.camera.content.1": "便捷工具键可切换为拍照选项。切换后，按下便捷工具键即可快速进入相机模式，进行拍摄。",
+  "tutorial.explore.camera.content.2": "在相机模式中，除了可以切换相机的参数，还可在取景时使用贴纸。可以取景时实时预览到贴纸的位置并自由移动。",
+  "tutorial.explore.camera.content.3": "在相机模式中，可以使用预设的滤镜，对画面产生不同的效果。",
+  
+  "tutorial.explore.bomb_tool.title": "便捷工具 - 爆炸物",
+  "tutorial.explore.bomb_tool.content.1": "获得工业爆炸物后，可以将便捷工具键切换为工业爆炸物选项。切换后，按下便捷工具键即可快捷使用。",
+  
+  "tutorial.explore.fill.title": "便捷工具 - 盛装",
+  "tutorial.explore.fill.content.1": "便捷工具键可切换为盛装选项。在充满液体的湖泊或水池附近时，盛装选项下的便捷工具键会亮起，可进行液体盛装与倾倒。",
+  "tutorial.explore.fill.content.2": "便捷工具键的盛装功能目前只能在武陵地区使用，无法应用于四号谷地。",
+  
+  "tutorial.explore.spray.title": "便捷工具 - 喷洒",
+  "tutorial.explore.spray.content.1": "便捷工具键可切换为喷洒选项。切换后，按下便捷工具键即可快速使用射流无人机。选择背包中消耗的液体后，即可通过射流无人机进行液体喷洒。",
+  
+  "tutorial.explore.repair.title": "及时维修",
+  "tutorial.explore.repair.content.1": "在探索中可能会碰到有设备损坏需要维修的情况。使用管理员能力，并消耗对应材料完成维修后，设备就可以正常使用了。",
+  
+  "tutorial.explore.power_equip.title": "电力装备",
+  "tutorial.explore.power_equip.content.1": "四号谷地中散布着一些损坏的电力装备，需要使用某些材料才能修复。修复完成后，可以获得一定的奖励。",
+  
+  "tutorial.explore.circuit.title": "源石电路修复",
+  "tutorial.explore.circuit.content.1": "管理员可以利用自己的源石权限重构已损坏的源石电路。拖动并旋转右侧源石电路组件到源石电路上，满足对应行列的格数需求。",
+  "tutorial.explore.circuit.content.2": "管理员在特定的位置才能回忆起如何构造一些特殊的电路组件。",
+  
+  "tutorial.explore.space.title": "协议空间",
+  "tutorial.explore.space.content.1": "塔卫二分布着一些协议空间，小队进入后会前往一个独立的空间进行探索。可以查看协议空间的基本信息、危险程度和敌方情报。某些协议空间还有着可回收的资源，可根据当前资源情况自行选择所需探索的协议空间。",
+  
+  "tutorial.explore.sanity.title": "理智",
+  "tutorial.explore.sanity.content.1": "探索可以回收资源的协议空间时，会消耗理智。理智消耗后，会随自然时间回复，达到上限后停止。可使用特定道具回复理智。",
+  
+  "tutorial.explore.bomb.title": "爆炸物",
+  "tutorial.explore.bomb.content.1": "爆炸物可在源石材料桶处制作。可参照瞄准线提示，并转动视角进行瞄准，按下攻击键即可扔出。爆炸物在接触任何物体后，即会发生爆炸，能够爆破某些石块与墙体，并对敌方造成伤害，但不会对友方单位造成伤害。",
+  "tutorial.explore.bomb.content.2": "由于源石材料桶制作的爆炸物稳定性有限，需要在一定范围内才可使用。当爆炸物远离源石材料桶一定距离，则会挥发消失。消失之后可等待片刻，则可以在源石材料桶处重新制作。",
+  
+  "tutorial.explore.power_terminal.title": "供电终端",
+  "tutorial.explore.power_terminal.content.1": "供电终端通常为大门、开关等设备供电。当为供电终端供电后，即可控制大门或开关。",
+  
+  "tutorial.explore.rope.title": "绳索",
+  "tutorial.explore.rope.content.1": "靠近并进行交互后，即可搭乘绳索，前往高处。",
+  "tutorial.explore.rope.content.2": "部分绳索初始处于不可用状态，需要先从上方装置放下绳索后才可使用。",
+  
+  "tutorial.explore.float_box.title": "悬浮箱子",
+  "tutorial.explore.float_box.content.1": "靠近并按下交互键后，箱体会微微悬浮并跟随干员移动，但是无法避开障碍物。再次按下交互键可以放下悬浮箱子。",
+  "tutorial.explore.float_box.content.2": "悬浮箱子可以用来作为垫脚抵达高处或作为重物启动感应开关。",
+  
+  "tutorial.explore.float_sensor.title": "悬浮箱子感应开关",
+  "tutorial.explore.float_sensor.content.1": "当悬浮箱子被移动至感应开关上方，并停止激活后，感应开关便会启动。",
+  
+  "tutorial.explore.float_elevator.title": "悬浮箱子运输电梯",
+  "tutorial.explore.float_elevator.content.1": "可以运输悬浮箱子的电梯。",
+  
+  "tutorial.explore.repair_tip.title": "维修灵感点",
+  "tutorial.explore.repair_tip.content.1": "平平无奇的区域，但似乎能帮助管理员回忆起一些维修技巧。不妨四处看看，或许那些仍能运作的设备，又或者岩石与草木，都能为你提供维修灵感。",
+  
+  "tutorial.explore.forklift.title": "叉车",
+  "tutorial.explore.forklift.content.1": "交互后，叉车会将所持货物抬高。",
+  
+  "tutorial.explore.jet.title": "自动喷气装置",
+  "tutorial.explore.jet.content.1": "站上去会自动触发喷气，可以抵达普通跳跃无法到达的高处。",
+  
+  "tutorial.explore.hit_device.title": "受击装置",
+  "tutorial.explore.hit_device.content.1": "当受击装置受到攻击或爆炸冲击会暂时改变运行状态。",
+  
+  "tutorial.explore.laser.title": "防御激光",
+  "tutorial.explore.laser.content.1": "被激光命中后会被击退或击飞，虽然不会受伤，但仍需注意躲避。",
+  
+  "tutorial.explore.rabbit.title": "长耳兽",
+  "tutorial.explore.rabbit.content.1": "长耳兽是生活在塔卫二上的一种生物。跟随背负花朵的长耳兽，可以找到一些它藏匿起来的资源。",
+  "tutorial.explore.rabbit.content.2": "在跟随长耳兽的过程中，如果与它间隔太远，它会重新回到一开始的位置。",
+  
+  "tutorial.explore.gel.title": "易燃凝胶",
+  "tutorial.explore.gel.content.1": "易燃凝胶是一种易燃、易爆物质，在被工业爆炸物引爆后，会引发周边其他的易燃凝胶爆炸。",
+  
+  "tutorial.explore.launcher.title": "弹射装置",
+  "tutorial.explore.launcher.content.1": "可使用弹射装置进行一次长距离的跳跃，抵达普通跳跃无法到达的高处。弹射装置处于激活状态时，站立在其上并按下跳跃键即可使用。",
+  "tutorial.explore.launcher.content.2": "某些弹射装置，需要激活对应的受击装置后能够使用；还有一些弹射装置，需要传输电力至对应的供电终端后，才能够使用。",
+  
+  "tutorial.explore.beat_device.title": "击打装置",
+  "tutorial.explore.beat_device.content.1": "通过击打装置，可以让其转动起来。需要持续击打此类装置，并将转速维持在一定区间内。转速过快或过慢都会损失进度。",
+  
+  "tutorial.explore.seesaw.title": "活动翘板",
+  "tutorial.explore.seesaw.content.1": "踩上活动翘板的一边时，另一边会升高。可以在倾斜时快速通过，前往更高处。",
+  
+  "tutorial.explore.net.title": "高压阻拦网",
+  "tutorial.explore.net.content.1": "高压阻拦网激活时，无法通过。沿着电力运输线路找到其对应的开关，即可关闭高压阻拦网，通过原本被其封锁的路段。",
+  
+  "tutorial.explore.recycler.title": "资源回收站",
+  "tutorial.explore.recycler.content.1": "资源回收站在解锁后会定期回收资源。当资源装满后靠近，货箱会升起，与其交互可以收取全部资源。",
+  "tutorial.explore.recycler.content.2": "消耗对应地区的调度券可解锁、升级资源回收站，从而激活其功能，提升所收取资源的价值。",
+  
+  "tutorial.explore.remote_recycler.title": "远程收取航天建材资源",
+  "tutorial.explore.remote_recycler.content.1": "当任一资源回收站升至4级后，可在其地图详情页中，一键收取对应地区所有4级资源回收站的航天建材资源。",
+  
+  "tutorial.explore.robot.title": "故障机器人",
+  "tutorial.explore.robot.content.1": "因各种状况而陷入故障的Delta型多功能机器人。还请管理员使用能力多多修复它们吧！",
+  
+  "tutorial.explore.lock_box.title": "锁闭协议储藏箱",
+  "tutorial.explore.lock_box.content.1": "塔卫二上分布着一些锁闭储藏箱，只有找到分散在周围的三个锁闭醚质后，才能将其解锁。",
+  
+  "tutorial.explore.equip_box.title": "装备模板箱",
+  "tutorial.explore.equip_box.content.1": "装备模板箱中存放着机器人们收集来的装备生产数据。打开模板箱可以解锁新的装备制造模板。不同模板需要用不同地区的主要装备原件才能生产。",
+  "tutorial.explore.equip_box.content.2": "在不同区域的装备模板箱中获得的装备制造模板，可能会需求不同的材料进行制造。如在清波寨获得的装备配方，需要使用赤铜装备原件进行制造。",
+  
+  "tutorial.explore.energy.title": "能量淤积点",
+  "tutorial.explore.energy.content.1": "塔卫二中的某些地方会出现能量淤积点。靠近能量淤积点并激发，可以查看能量淤积点的详细信息。",
+  "tutorial.explore.energy.content.2": "开启挑战后，淤积点处将会出现大量敌人。首次击败某个能量淤积点出现的全部敌人后会获得首通奖励。",
+  
+  "tutorial.explore.heavy_energy.title": "重度能量淤积点",
+  "tutorial.explore.heavy_energy.content.1": "击败重度能量淤积点的敌人后，可以消耗理智，获取更多基质。每个淤积点获取的基质会拥有一定范围内的基质属性。",
+  "tutorial.explore.heavy_energy.content.2": "可以通过在重度能量淤积点处预刻写基质属性，来限定获取的武器基质拥有的属性。预刻写生效需要在领取奖励时消耗所在地区的刻写券。",
+  
+  "tutorial.explore.temp_energy.title": "暂存能量淤积点",
+  "tutorial.explore.temp_energy.content.1": "超域能量聚集产生的奇异光团。与其交互后，击败被超域能量吸引的敌人，可获取奖励。",
+  "tutorial.explore.temp_energy.content.2": "扫描暂存能量淤积点可以查看敌人的数量和强度。",
+  
+  "tutorial.explore.blastable.title": "可爆破物",
+  "tutorial.explore.blastable.content.1": "某些物体可以被爆炸物爆破，打开新的通路或获取隐藏的物品。",
+  
+  "tutorial.explore.vortex.title": "涡流团",
+  "tutorial.explore.vortex.content.1": "涡流团是一种特殊的环境现象，可以将干员和物体卷入其中，进行快速传送。",
+  
+  "tutorial.explore.crane_terminal.title": "吊运装置终端",
+  "tutorial.explore.crane_terminal.content.1": "通过吊运装置终端可以控制吊运装置，移动重物或到达难以抵达的位置。",
+  
+  "tutorial.explore.crane.title": "塔吊",
+  "tutorial.explore.crane.content.1": "塔吊是用于吊运大型物体的设备，可以帮助管理员搬运重物或到达高处。",
+  
+  "tutorial.explore.scan_find.title": "扫描寻物",
+  "tutorial.explore.scan_find.content.1": "通过扫描可以发现隐藏的物品和线索，帮助推进探索进度。",
+  
+  "tutorial.explore.erosion.title": "动态侵蚀",
+  "tutorial.explore.erosion.content.1": "动态侵蚀是塔卫二上的一种特殊现象，会持续改变地形。需要注意规避侵蚀区域。",
+  
+  "tutorial.explore.scan_erosion.title": "使用扫描解析动态侵蚀",
+  "tutorial.explore.scan_erosion.content.1": "通过扫描可以分析动态侵蚀的范围和强度，帮助规划安全的行进路线。",
+  
+  "tutorial.explore.anchor.title": "锚点与源石树枝",
+  "tutorial.explore.anchor.content.1": "锚点可以固定绳索，源石树枝是塔卫二上常见的自然结构。",
+  
+  "tutorial.explore.tree_bug.title": "树枝源石虫",
+  "tutorial.explore.tree_bug.content.1": "树枝源石虫是一种寄生在源石树枝上的生物，需要小心应对。",
+  
+  "tutorial.explore.shy_bug.title": "胆小源石虫",
+  "tutorial.explore.shy_bug.content.1": "胆小源石虫是一种容易受惊的生物，受到惊吓会逃窜。",
+  
+  "tutorial.explore.sand_leaf.title": "砂叶",
+  "tutorial.explore.sand_leaf.content.1": "砂叶是武陵地区特有的一种植物，可以用于制作或作为材料。",
+  
+  "tutorial.explore.old_belt.title": "旧式传送带",
+  "tutorial.explore.old_belt.content.1": "旧式传送带仍然可以使用，可以帮助运输物品。",
+  
+  "tutorial.explore.steam.title": "过热蒸汽",
+  "tutorial.explore.steam.content.1": "过热蒸汽区域温度极高，需要小心躲避或使用防护装备。",
+  
+  "tutorial.explore.turbulence.title": "紊乱值",
+  "tutorial.explore.turbulence.content.1": "紊乱值过高会导致设备故障或环境异常，需要及时处理。",
+  
+  "tutorial.explore.crystal.title": "沉积晶石",
+  "tutorial.explore.crystal.content.1": "沉积晶石是稀有矿物，可以用于高级制作。",
+  
+  "tutorial.explore.crystal_thing.title": "沉积具象物",
+  "tutorial.explore.crystal_thing.content.1": "沉积具象物是晶石的凝聚形态，具有特殊效果。",
+  
+  "tutorial.explore.entrust.title": "委托与辅助探测技术",
+  "tutorial.explore.entrust.content.1": "可以接受各种委托任务，获得奖励并推进剧情。",
+  
+  "tutorial.explore.package.title": "包裹",
+  "tutorial.explore.package.content.1": "探索中可以获得各种包裹，里面可能藏有惊喜。",
+  
+  "tutorial.explore.ventilation.title": "百叶箱",
+  "tutorial.explore.ventilation.content.1": "百叶箱是通风设备，可以调节局部环境。",
+  
+  "tutorial.explore.vending.title": "贩售机",
+  "tutorial.explore.vending.content.1": "贩售机可以购买各种实用道具。",
+  
+  "tutorial.explore.heal_core.title": "治愈核",
+  "tutorial.explore.heal_core.content.1": "治愈核可以持续恢复周围干员的生命值。",
+  
+  "tutorial.explore.big_launcher.title": "大型弹射装置",
+  "tutorial.explore.big_launcher.content.1": "大型弹射装置可以跨越更远的距离，适合到达远处的高处。",
+  
+  "tutorial.explore.explosive_bucket.title": "易爆物储藏桶",
+  "tutorial.explore.explosive_bucket.content.1": "易爆物储藏桶内存有易燃易爆物质，受到冲击会爆炸。",
+  
+  "tutorial.explore.tianshi.title": "天师桩",
+  "tutorial.explore.tianshi.content.1": "天师桩是武陵地区的特色装置，具有特殊功能。",
+  
+  "tutorial.explore.scan_liquid.title": "扫描 - 液体",
+  "tutorial.explore.scan_liquid.content.1": "使用扫描可以分析液体的成分和特性。",
+  
+  "tutorial.explore.liquid_level.title": "液面升降",
+  "tutorial.explore.liquid_level.content.1": "通过控制装置可以调节液面高度，改变环境。",
+  
+  "tutorial.explore.drain.title": "排水闸",
+  "tutorial.explore.drain.content.1": "排水闸用于控制水流，可以排放积水或引导水流方向。",
+  
+  "tutorial.explore.water_wheel.title": "水车与水渠",
+  "tutorial.explore.water_wheel.content.1": "水车可以利用水流动力，水渠用于引导水流。",
+  
+  "tutorial.explore.wheel_device.title": "转轮机关",
+  "tutorial.explore.wheel_device.content.1": "转轮机关需要持续转动才能维持运行。",
+  
+  "tutorial.explore.iron_wheel.title": "铁叶转轮",
+  "tutorial.explore.iron_wheel.content.1": "铁叶转轮是坚固的旋转装置，可以承受更大的重量。",
+  
+  "tutorial.explore.warn_project.title": "警示投影",
+  "tutorial.explore.warn_project.content.1": "警示投影会显示警告信息，提醒干员注意危险。",
+  
+  "tutorial.explore.flow_node.title": "控流节点",
+  "tutorial.explore.flow_node.content.1": "控流节点可以控制水流的开关和方向。",
+  
+  "tutorial.explore.xirong_flow.title": "息壤控流节点",
+  "tutorial.explore.xirong_flow.content.1": "息壤控流节点是武陵地区特有的水流控制设备。",
+  
+  "tutorial.explore.wuling_erosion.title": "武陵动态侵蚀",
+  "tutorial.explore.wuling_erosion.content.1": "武陵地区的动态侵蚀具有独特特征，需要特殊应对。",
+  
+  "tutorial.explore.wuling_erosion_small.title": "武陵动态侵蚀 - 小规模",
+  "tutorial.explore.wuling_erosion_small.content.1": "小规模的侵蚀相对容易规避，但仍然需要注意。",
+  
+  "tutorial.explore.erosion_block.title": "侵蚀阻碍",
+  "tutorial.explore.erosion_block.content.1": "侵蚀会阻碍前进，需要找到绕过或清除的方法。",
+  
+  "tutorial.explore.wuling_active.title": "武陵的过活跃侵蚀",
+  "tutorial.explore.wuling_active.content.1": "过活跃侵蚀区域需要特别小心，环境变化剧烈。",
+  
+  "tutorial.explore.wuling_active_small.title": "武陵地区的过活跃动态侵蚀 - 小规模",
+  "tutorial.explore.wuling_active_small.content.1": "小规模的过活跃侵蚀相对容易处理。",
+  
+  "tutorial.explore.guide_light.title": "引导灯",
+  "tutorial.explore.guide_light.content.1": "引导灯可以指引方向，帮助在复杂地形中找到路。",
+  
+  "tutorial.explore.water_block.title": "需水方块",
+  "tutorial.explore.water_block.content.1": "需水方块需要水分才能维持运转。",
+  
+  "tutorial.explore.moving_lotus.title": "会移动的荷叶",
+  "tutorial.explore.moving_lotus.content.1": "会移动的荷叶是武陵地区特有的植物，可以作为踏脚点。",
+  
+  "tutorial.explore.wilt_lotus.title": "枯萎荷叶",
+  "tutorial.explore.wilt_lotus.content.1": "枯萎荷叶无法承重，踩上去会掉落。",
+  
+  "tutorial.explore.supply_box.title": "物资箱",
+  "tutorial.explore.supply_box.content.1": "物资箱内存有各种补给，可以帮助探索。",
+  
+  "tutorial.explore.butterfly.title": "引路蝴蝶",
+  "tutorial.explore.butterfly.content.1": "引路蝴蝶会指引隐藏的路径或物品位置。",
+  
+  "tutorial.explore.array_stable.title": "阵列稳定桩",
+  "tutorial.explore.array_stable.content.1": "阵列稳定桩可以稳定周围的阵列系统。",
+  
+  "tutorial.explore.sensor_switch.title": "感应开关",
+  "tutorial.explore.sensor_switch.content.1": "感应开关可以感应物体的接近并触发机关。",
+  
+  "tutorial.explore.water_valve.title": "水位控制阀",
+  "tutorial.explore.water_valve.content.1": "水位控制阀可以调节水位高低。",
+  
+  "tutorial.explore.pressure_plate.title": "压力板",
+  "tutorial.explore.pressure_plate.content.1": "压力板会在受到足够重量时激活。",
+  
+  "tutorial.explore.small_sword.title": "小剑桩",
+  "tutorial.explore.small_sword.content.1": "小剑桩是武陵地区的机关，需要正确触发。",
+  
+  "tutorial.explore.balance_switch.title": "平衡总控开关",
+  "tutorial.explore.balance_switch.content.1": "平衡总控开关控制多个关联机关。",
+  
+  "tutorial.explore.firefly.title": "传递萤火虫",
+  "tutorial.explore.firefly.content.1": "传递萤火虫可以携带小型物品进行传递。",
+  
+  "tutorial.explore.xirong_bridge.title": "息壤桥",
+  "tutorial.explore.xirong_bridge.content.1": "息壤桥是利用息壤技术建造的临时桥梁。",
+  
+  "tutorial.explore.optical_fog.title": "光学雾影",
+  "tutorial.explore.optical_fog.content.1": "光学雾影会干扰视线，需要特殊方法消除。",
+  
+  "tutorial.explore.rotary_bridge.title": "可旋转桥梁",
+  "tutorial.explore.rotary_bridge.content.1": "可旋转桥梁可以改变通行方向。",
+  
+  "tutorial.explore.erosion_barrier.title": "侵蚀屏障",
+  "tutorial.explore.erosion_barrier.content.1": "侵蚀屏障需要清除侵蚀才能通过。",
+  
+  "tutorial.explore.charge_track.title": "充能轨道",
+  "tutorial.explore.charge_track.content.1": "充能轨道可以为设备提供电力传输。",
+  
+  "tutorial.explore.colorimeter.title": "二色仪",
+  "tutorial.explore.colorimeter.content.1": "二色仪可以分析物质的颜色和成分。",
+  
+  "tutorial.explore.beast_heart.title": "巨兽心脏",
+  "tutorial.explore.beast_heart.content.1": "巨兽心脏是强大的能量源，需要特殊方法采集。",
+  
+  "tutorial.explore.reset_xirong.title": "复位息壤导流轨道系统",
+  "tutorial.explore.reset_xirong.content.1": "复位息壤导流轨道系统可以重新分配息壤。",
+  
+  "tutorial.explore.overload_core.title": "过载的阵列核心",
+  "tutorial.explore.overload_core.content.1": "过载的阵列核心需要先解除过载才能使用。"
+}

@@ -1,0 +1,6 @@
+{
+  "textures": {
+    "still": "endshopattribute:block/deep_water_still",
+    "flowing": "endshopattribute:block/deep_water_flow"
+  }
+}

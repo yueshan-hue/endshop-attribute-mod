@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "endshopattribute:item/ferrous_chloride_bucket"
+  }
+}

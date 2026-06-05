@@ -1,0 +1,408 @@
+{
+  "branches": {
+    "combat": {
+      "name": "战斗",
+      "talents": [
+        {
+          "id": "combat_tier0",
+          "tier": 0,
+          "name": "战斗",
+          "description": "基础战力，提升1点基础攻击力与1点基础防御力",
+          "max_rank": 1,
+          "entry": true,
+          "prerequisites": [],
+          "effect": {
+            "type": "attribute_modifier",
+            "value": 1.0,
+            "attribute": "attack_damage"
+          }
+        },
+        {
+          "id": "combat_tier1_resilience",
+          "tier": 1,
+          "name": "战斗韧性",
+          "description": "基础防御力额外+1，受到的物理伤害降低1%",
+          "max_rank": 1,
+          "exclusive_group": "combat_tier1_path",
+          "prerequisites": ["combat_tier0"],
+          "effect": {
+            "type": "defense_bonus",
+            "value": 1.0,
+            "attribute": "armor"
+          }
+        },
+        {
+          "id": "combat_tier1_melee",
+          "tier": 1,
+          "name": "近战精通",
+          "description": "基础攻击力额外+1，近战攻击时有3%概率造成小额额外伤害",
+          "max_rank": 1,
+          "exclusive_group": "combat_tier1_path",
+          "prerequisites": ["combat_tier0"],
+          "effect": {
+            "type": "damage_bonus",
+            "value": 1.0,
+            "attribute": "melee_damage"
+          }
+        },
+        {
+          "id": "combat_tier2_counter",
+          "tier": 2,
+          "name": "反击强化",
+          "description": "格挡后有8%概率发动反击，造成50%攻击力的伤害",
+          "max_rank": 1,
+          "prerequisites": ["combat_tier1_resilience"],
+          "effect": {
+            "type": "damage_bonus",
+            "value": 50.0,
+            "attribute": "counter_damage"
+          }
+        },
+        {
+          "id": "combat_tier2_berserk",
+          "tier": 2,
+          "name": "狂暴",
+          "description": "生命值低于30%时，攻击力提升20%",
+          "max_rank": 1,
+          "prerequisites": ["combat_tier1_melee"],
+          "effect": {
+            "type": "damage_bonus",
+            "value": 20.0,
+            "attribute": "low_health_damage"
+          }
+        },
+        {
+          "id": "combat_tier2_learn_strength",
+          "tier": 2,
+          "name": "力量觉醒",
+          "description": "解锁被动技能「力量强化」",
+          "max_rank": 1,
+          "prerequisites": ["combat_tier1_melee"],
+          "effect": {
+            "type": "learn_skill",
+            "value": 1,
+            "attribute": "strength_boost"
+          }
+        },
+        {
+          "id": "combat_tier3_mastery",
+          "tier": 3,
+          "name": "战斗大师",
+          "description": "暴击率+3%，暴击伤害+10%",
+          "max_rank": 1,
+          "prerequisites": ["combat_tier2_berserk"],
+          "effect": {
+            "type": "attribute_modifier",
+            "value": 3.0,
+            "attribute": "crit_chance"
+          }
+        },
+        {
+          "id": "combat_tier3_cooldown",
+          "tier": 3,
+          "name": "战技娴熟",
+          "description": "所有技能冷却缩减10%",
+          "max_rank": 1,
+          "prerequisites": ["combat_tier2_counter"],
+          "effect": {
+            "type": "cooldown_reduction",
+            "value": 10.0,
+            "attribute": "skill_cooldown"
+          }
+        }
+      ]
+    },
+    "forging": {
+      "name": "锻造",
+      "talents": [
+        {
+          "id": "forging_tier0",
+          "tier": 0,
+          "name": "锻造",
+          "description": "基础锻造，可锻造普通品质装备",
+          "max_rank": 1,
+          "entry": true,
+          "prerequisites": [],
+          "effect": {
+            "type": "special_ability",
+            "value": 1.0,
+            "attribute": "crafting_unlock"
+          }
+        },
+        {
+          "id": "forging_tier1_quality",
+          "tier": 1,
+          "name": "品质提升",
+          "description": "锻造装备时有10%概率提升一个品质等级",
+          "max_rank": 1,
+          "prerequisites": ["forging_tier0"],
+          "effect": {
+            "type": "special_ability",
+            "value": 10.0,
+            "attribute": "quality_upgrade_chance"
+          }
+        },
+        {
+          "id": "forging_tier2_durability",
+          "tier": 2,
+          "name": "精工锻造",
+          "description": "装备耐久损耗降低15%",
+          "max_rank": 1,
+          "prerequisites": ["forging_tier1_quality"],
+          "effect": {
+            "type": "special_ability",
+            "value": 15.0,
+            "attribute": "repair_bonus"
+          }
+        }
+      ]
+    },
+    "agility": {
+      "name": "敏捷",
+      "talents": [
+        {
+          "id": "agility_tier0",
+          "tier": 0,
+          "name": "敏捷",
+          "description": "基础敏捷，提升0.1点基础速度与1%闪避率",
+          "max_rank": 1,
+          "entry": true,
+          "prerequisites": [],
+          "effect": {
+            "type": "speed_bonus",
+            "value": 0.1,
+            "attribute": "movement_speed"
+          }
+        },
+        {
+          "id": "agility_tier1_dodge",
+          "tier": 1,
+          "name": "闪避大师",
+          "description": "闪避率提升至5%，闪避成功后恢复2点耐力",
+          "max_rank": 1,
+          "prerequisites": ["agility_tier0"],
+          "effect": {
+            "type": "defense_bonus",
+            "value": 5.0,
+            "attribute": "dodge_chance"
+          }
+        },
+        {
+          "id": "agility_tier2_learn_agility",
+          "tier": 2,
+          "name": "疾风步",
+          "description": "解锁被动技能「敏捷强化」",
+          "max_rank": 1,
+          "prerequisites": ["agility_tier1_dodge"],
+          "effect": {
+            "type": "learn_skill",
+            "value": 1,
+            "attribute": "agility_boost"
+          }
+        },
+        {
+          "id": "agility_tier2_sprint",
+          "tier": 2,
+          "name": "迅捷突袭",
+          "description": "移动速度额外+5%",
+          "max_rank": 1,
+          "exclusive_group": "agility_tier2_path",
+          "prerequisites": ["agility_tier1_dodge"],
+          "effect": {
+            "type": "speed_bonus",
+            "value": 0.05,
+            "attribute": "movement_speed"
+          }
+        }
+      ]
+    },
+    "profession": {
+      "name": "职业",
+      "talents": [
+        {
+          "id": "profession_tier0",
+          "tier": 0,
+          "name": "职业",
+          "description": "基础职业加持，根据自身职业获得专属基础被动",
+          "max_rank": 1,
+          "entry": true,
+          "prerequisites": [],
+          "effect": {
+            "type": "special_ability",
+            "value": 1.0,
+            "attribute": "class_passive"
+          }
+        },
+        {
+          "id": "profession_tier1_heal",
+          "tier": 1,
+          "name": "应急治疗",
+          "description": "解锁战技「快速治疗」",
+          "max_rank": 1,
+          "prerequisites": ["profession_tier0"],
+          "effect": {
+            "type": "learn_skill",
+            "value": 1,
+            "attribute": "quick_heal"
+          }
+        },
+        {
+          "id": "profession_tier2_mastery",
+          "tier": 2,
+          "name": "职业精通",
+          "description": "根据当前职业获得额外5%全属性加成",
+          "max_rank": 1,
+          "prerequisites": ["profession_tier1_heal"],
+          "effect": {
+            "type": "special_ability",
+            "value": 5.0,
+            "attribute": "profession_mastery"
+          }
+        }
+      ]
+    },
+    "wisdom": {
+      "name": "智慧",
+      "talents": [
+        {
+          "id": "wisdom_tier0",
+          "tier": 0,
+          "name": "智慧",
+          "description": "基础智慧，提升1%暴击率",
+          "max_rank": 1,
+          "entry": true,
+          "prerequisites": [],
+          "effect": {
+            "type": "attribute_modifier",
+            "value": 1.0,
+            "attribute": "crit_chance"
+          }
+        },
+        {
+          "id": "wisdom_tier1_analysis",
+          "tier": 1,
+          "name": "弱点分析",
+          "description": "攻击时有5%概率识破敌人弱点，造成150%伤害",
+          "max_rank": 1,
+          "prerequisites": ["wisdom_tier0"],
+          "effect": {
+            "type": "damage_bonus",
+            "value": 50.0,
+            "attribute": "weakness_damage"
+          }
+        },
+        {
+          "id": "wisdom_tier2_learn_wisdom",
+          "tier": 2,
+          "name": "智识扩展",
+          "description": "解锁被动技能「智识强化」",
+          "max_rank": 1,
+          "prerequisites": ["wisdom_tier1_analysis"],
+          "effect": {
+            "type": "learn_skill",
+            "value": 1,
+            "attribute": "wisdom_boost"
+          }
+        },
+        {
+          "id": "wisdom_tier2_crit",
+          "tier": 2,
+          "name": "致命洞察",
+          "description": "暴击伤害+15%",
+          "max_rank": 1,
+          "prerequisites": ["wisdom_tier1_analysis"],
+          "effect": {
+            "type": "attribute_modifier",
+            "value": 0.15,
+            "attribute": "crit_damage"
+          }
+        }
+      ]
+    },
+    "magic": {
+      "name": "魔法",
+      "talents": [
+        {
+          "id": "magic_tier0",
+          "tier": 0,
+          "name": "魔法",
+          "description": "基础魔力，提升魔力恢复与法术抗性",
+          "max_rank": 1,
+          "entry": true,
+          "prerequisites": [],
+          "effect": {
+            "type": "mana_regen",
+            "value": 2.0,
+            "attribute": "mana_max"
+          }
+        },
+        {
+          "id": "magic_tier1_concentration",
+          "tier": 1,
+          "name": "专注",
+          "description": "施法速度提升10%，魔力消耗降低5%",
+          "max_rank": 1,
+          "prerequisites": ["magic_tier0"],
+          "effect": {
+            "type": "special_ability",
+            "value": 10.0,
+            "attribute": "cast_speed"
+          }
+        },
+        {
+          "id": "magic_tier1_resist",
+          "tier": 1,
+          "name": "法术屏障",
+          "description": "法术抗性+5%",
+          "max_rank": 1,
+          "exclusive_group": "magic_tier1_path",
+          "prerequisites": ["magic_tier0"],
+          "effect": {
+            "type": "attribute_modifier",
+            "value": 5.0,
+            "attribute": "spell_resistance"
+          }
+        },
+        {
+          "id": "magic_tier2_ice",
+          "tier": 2,
+          "name": "冰晶术式",
+          "description": "解锁战技「冰晶」",
+          "max_rank": 1,
+          "prerequisites": ["magic_tier1_concentration"],
+          "effect": {
+            "type": "learn_skill",
+            "value": 1,
+            "attribute": "ice_crystal"
+          }
+        },
+        {
+          "id": "magic_tier2_willpower",
+          "tier": 2,
+          "name": "意志延伸",
+          "description": "解锁被动技能「意志强化」",
+          "max_rank": 1,
+          "prerequisites": ["magic_tier1_resist"],
+          "effect": {
+            "type": "learn_skill",
+            "value": 1,
+            "attribute": "willpower_boost"
+          }
+        },
+        {
+          "id": "magic_tier3_arcane",
+          "tier": 3,
+          "name": "奥术精通",
+          "description": "魔力恢复速率+50%，技能冷却缩减5%",
+          "max_rank": 1,
+          "prerequisites": ["magic_tier2_ice"],
+          "effect": {
+            "type": "cooldown_reduction",
+            "value": 5.0,
+            "attribute": "skill_cooldown"
+          }
+        }
+      ]
+    }
+  }
+}

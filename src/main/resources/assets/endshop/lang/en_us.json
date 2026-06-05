@@ -1,0 +1,215 @@
+{
+  "item.endshop.encyclopedia_book": "Endfield Encyclopedia",
+  "item.endshop.encyclopedia_book.tooltip": "Click to open the tutorial encyclopedia",
+  
+  "gui.endshop.encyclopedia.title": "Endfield Encyclopedia",
+  "gui.endshop.encyclopedia.select_hint": "Select a tutorial to view details",
+  "gui.endshop.encyclopedia.related": "Related Tutorials:",
+  
+  "tutorial.category.interface": "Interface",
+  "tutorial.category.growth": "Operator Growth",
+  "tutorial.category.exploration": "Exploration",
+  "tutorial.category.construction": "Construction",
+  "tutorial.category.ship": "Dijiang Ship",
+  
+  "tutorial.unlock.always": "Always Unlocked",
+  "tutorial.unlock.has_operator": "Own at least 1 operator",
+  "tutorial.unlock.has_elite": "Own an elite operator",
+  
+  "tutorial.interface.protocol.title": "Protocol Synchronizer",
+  "tutorial.interface.protocol.content.1": "The Protocol Synchronizer integrates various functions used in exploration.",
+  "tutorial.interface.protocol.content.2": "Click the center area to open the regional overview, or press M.",
+  
+  "tutorial.interface.map.title": "Map",
+  "tutorial.interface.map.content.1": "View terrain and information about the current area on the map.",
+  "tutorial.interface.map.content.2": "Select markers on the map to view details such as protocol teleport points and quest markers.",
+  
+  "tutorial.interface.inventory.title": "Backpack & Storage",
+  "tutorial.interface.inventory.content.1": "Items collected on Tau-2 and items produced through the integrated industrial system are stored in your backpack and storage.",
+  "tutorial.interface.inventory.content.2": "When the backpack is full, you cannot add new items.",
+  
+  "tutorial.interface.vault.title": "Vault",
+  "tutorial.interface.vault.content.1": "Weapons, matrices, equipment and other valuable items are stored in the vault, separate from your backpack and storage.",
+  
+  "tutorial.interface.team.title": "Team Setup",
+  "tutorial.interface.team.content.1": "View and adjust your exploration squad's formation. Arrange operators wisely to face different challenges.",
+  
+  "tutorial.interface.friends.title": "Friends",
+  "tutorial.interface.friends.content.1": "Your profile shows administrator information visible to other players.",
+  "tutorial.interface.friends.content.2": "The friends system integrates profile, friends list, and add friends functions.",
+  
+  "tutorial.interface.glory.title": "Path of Glory",
+  "tutorial.interface.glory.content.1": "The Path of Glory contains information about all Tau-2 etchings. Freely edit and display earned etchings.",
+  "tutorial.interface.glory.content.2": "Edited etchings will be displayed on your profile and the Dijiang Ship etching wall.",
+  
+  "tutorial.interface.archive.title": "Archive",
+  "tutorial.interface.archive.content.1": "The Intelligence Archive is maintained by the S.O.W. office.",
+  "tutorial.interface.archive.content.2": "Collect clues related to various events in the Intelligence Collection and conduct investigations.",
+  
+  "tutorial.growth.upgrade.title": "Operator Upgrade",
+  "tutorial.growth.upgrade.content.1": "Use operator experience materials to increase operator experience and level.",
+  "tutorial.growth.upgrade.content.2": "Leveling up increases attribute values and health. Reach level cap requires elite advancement.",
+  
+  "tutorial.growth.talent.title": "Talent Array",
+  "tutorial.growth.talent.content.1": "View all combat skills, abilities, talents and elite progress of an operator.",
+  "tutorial.growth.talent.content.2": "After elite advancement, you can enhance combat skills and activate more skill nodes.",
+  
+  "tutorial.growth.attributes.title": "Operator Attributes",
+  "tutorial.growth.attributes.content.1": "Each operator has Power, Agility, Intellect and Will attributes that provide different stat bonuses.",
+  "tutorial.growth.attributes.content.2": "Primary attribute increases provide large attack bonuses, secondary attributes provide small bonuses.",
+  
+  "tutorial.growth.potential.title": "Operator Potential",
+  "tutorial.growth.potential.content.1": "Use operator tokens to improve potential stages for more bonuses.",
+  "tutorial.growth.potential.content.2": "Unlock potential stages 01, 03, 05 to obtain operator portraits and display them on the Dijiang Ship.",
+  
+  "tutorial.growth.weapon.title": "Weapons",
+  "tutorial.growth.weapon.content.1": "Weapons provide attack bonuses and have weapon skills that offer stat bonuses and skill effects.",
+  "tutorial.growth.weapon.content.2": "Use weapon upgrade materials to level up weapons. Reach level cap requires breakthrough materials.",
+  
+  "tutorial.growth.matrix.title": "Matrices",
+  "tutorial.growth.matrix.content.1": "Occasionally obtain activated substances - matrices - after battle. Each matrix enhances specific weapon skills.",
+  
+  "tutorial.growth.matrix_etching.title": "Matrix Etching",
+  "tutorial.growth.matrix_etching.content.1": "Use unwanted matrices to enhance existing ones. Each etching consumes one flawless matrix.",
+  "tutorial.growth.matrix_etching.content.2": "Successful etching improves matrix skill levels. Failed etching produces cooling grease.",
+  "tutorial.growth.matrix_etching.content.3": "Use cooling grease for guaranteed successful etching.",
+  
+  "tutorial.growth.equipment.title": "Equipment",
+  "tutorial.growth.equipment.content.1": "Equip operators with armor, gloves, and two accessories. Different equipment combinations activate set effects.",
+  
+  "tutorial.growth.equipment_craft.title": "Equipment Crafting",
+  "tutorial.growth.equipment_craft.content.1": "Use the integrated industrial system to craft equipment. Obtain templates to craft corresponding equipment.",
+  "tutorial.growth.equipment_craft.content.2": "Crafting equipment requires dispatch tickets and equipment components.",
+  
+  "tutorial.growth.equipment_refine.title": "Equipment Refinement",
+  "tutorial.growth.equipment_refine.content.1": "Refinement enhances gold equipment attributes by consuming materials.",
+  "tutorial.growth.equipment_refine.content.2": "Each refinement requires one gold equipment of the same type and a refinement reagent.",
+  "tutorial.growth.equipment_refine.content.3": "The consumed equipment must have the attribute being refined with initial value not lower than the target.",
+  "tutorial.growth.equipment_refine.content.4": "Each refinement accumulates progress. Max progress guarantees next refinement success.",
+  
+  "tutorial.exploration.permission.title": "Permission Rank & Action Credits",
+  "tutorial.exploration.permission.content.1": "Progress main quests to unlock higher permission ranks and various rewards.",
+  "tutorial.exploration.permission.content.2": "Complete quests, explore, and various activities accumulate action credits.",
+  "tutorial.exploration.permission.content.3": "Check upcoming rewards in the rank advancement panel.",
+  
+  "tutorial.exploration.level.title": "Exploration Level",
+  "tutorial.exploration.level.content.1": "Higher exploration levels increase operator level caps, rare resource spawns, and protocol space tiers.",
+  "tutorial.exploration.level.content.2": "World enemy levels also increase with exploration level.",
+  "tutorial.exploration.level.content.3": "After level 3, each level requires completing exploration level verification quests.",
+  "tutorial.exploration.level.content.4": "You can lower and restore exploration level at the Protocol Synchronizer with cooldown.",
+  
+  "tutorial.exploration.manual.title": "Action Manual",
+  "tutorial.exploration.manual.content.1": "The Action Manual integrates action nodes, daily quests, and tactical training to help you learn Tau-2 systems.",
+  
+  "tutorial.exploration.craft.title": "Simple Crafting",
+  "tutorial.exploration.craft.content.1": "Craft useful items from raw materials in your backpack. Example: convert buckwheat flowers into healing powder.",
+  
+  "tutorial.exploration.collect.title": "Collection Manual",
+  "tutorial.exploration.collect.content.1": "Record collected items and earn rewards based on cumulative collection progress.",
+  
+  "tutorial.exploration.item_use.title": "Using Items",
+  "tutorial.exploration.item_use.content.1": "Select usable items in your backpack to use them for healing or buffs.",
+  
+  "tutorial.exploration.tactical.title": "Tactical Items",
+  "tutorial.exploration.tactical.content.1": "Tactical items provide combat buffs. Equip each operator with one tactical item that auto-activates under specific conditions.",
+  
+  "tutorial.construction.system.title": "Regional Construction",
+  "tutorial.construction.system.content.1": "Build and develop areas of Tau-2 through the regional construction system.",
+  "tutorial.construction.system.content.2": "Exploring areas and supplying outposts earn regional construction value.",
+  
+  "tutorial.construction.base.title": "Outpost Management",
+  "tutorial.construction.base.content.1": "Establish contact with outposts to enable supply. Outposts produce dispatch tickets over time.",
+  "tutorial.construction.base.content.2": "Trade outpost goods for vouchers.",
+  "tutorial.construction.base.content.3": "Accumulate development value to upgrade outpost stages.",
+  
+  "tutorial.construction.supply.title": "Material Supply",
+  "tutorial.construction.supply.content.1": "Purchase goods at discount with dispatch tickets. Upgrade dispatchers to unlock more purchases.",
+  
+  "tutorial.construction.flex.title": "Flexible Demand",
+  "tutorial.construction.flex.content.1": "Prices fluctuate daily. Buy low, sell high for profit.",
+  "tutorial.construction.flex.content.2": "Friend ships have different prices - visit to sell goods.",
+  
+  "tutorial.construction.storage.title": "Storage Nodes",
+  "tutorial.construction.storage.content.1": "Unlock and upgrade storage nodes to increase regional warehouse capacity.",
+  
+  "tutorial.construction.delivery.title": "Package Delivery",
+  "tutorial.construction.delivery.content.1": "Package goods for delivery. Upgrade storage for larger capacity packages.",
+  "tutorial.construction.delivery.content.2": "Pick up goods and deliver to destination points.",
+  "tutorial.construction.delivery.content.3": "Accept others' delivery quests for dispatch tickets.",
+  
+  "tutorial.construction.delegate.title": "Delegate Delivery",
+  "tutorial.construction.delegate.content.1": "Delegate accepted delivery quests to other players.",
+  "tutorial.construction.delegate.content.2": "Both parties receive payment if completed by others.",
+  
+  "tutorial.construction.monitor.title": "Environmental Monitoring",
+  "tutorial.construction.monitor.content.1": "Accept and complete monitoring quests for rewards by taking photos.",
+  "tutorial.construction.monitor.content.2": "Unlock and upgrade monitoring terminals with dispatch tickets.",
+  "tutorial.construction.monitor.content.3": "Interact with light points to enter photo mode and capture targets.",
+  
+  "tutorial.construction.farming.title": "Farming",
+  "tutorial.construction.farming.content.1": "Craft field blocks in Simple Crafting. Place fields in designated areas for farming through seedling, watering, growth, and harvest stages.",
+  
+  "tutorial.construction.wuling_farming.title": "Wuling Farming",
+  "tutorial.construction.wuling_farming.content.1": "Some field blocks only farm in Wuling areas, like Golden Stone Rice.",
+  "tutorial.construction.wuling_farming.content.2": "Use sprinklers for automated watering.",
+  
+  "tutorial.construction.defense.title": "Regional Defense",
+  "tutorial.construction.defense.content.1": "Warning terminals appear at outposts, alerting to invasion threats.",
+  "tutorial.construction.defense.content.2": "Enemy invasion routes are shown. Enemies target the Command Core.",
+  "tutorial.construction.defense.content.3": "Deploy Command Cores to assist defense. Protect them from enemies.",
+  "tutorial.construction.defense.content.4": "Complete operator intervention for temporary security and bonus ticket accumulation.",
+  "tutorial.construction.defense.content.5": "Complete auto-defense for permanent ticket accumulation bonus.",
+  
+  "tutorial.ship.core.title": "Central Command",
+  "tutorial.ship.core.content.1": "Central Command manages the Dijiang Ship. View ship status and manage all cabin deployments.",
+  
+  "tutorial.ship.manufacture.title": "Manufacturing Cabin",
+  "tutorial.ship.manufacture.content.1": "Produce operator and weapon materials over time.",
+  "tutorial.ship.manufacture.content.2": "Select manufacturing plans and assigned operators will begin production.",
+  
+  "tutorial.ship.cultivate.title": "Cultivation Cabin",
+  "tutorial.ship.cultivate.content.1": "Produce elite materials, skill materials, and weapon advancement materials.",
+  "tutorial.ship.cultivate.content.2": "Cultivation requires cores extracted from other materials.",
+  
+  "tutorial.ship.deploy.title": "Operator Deployment",
+  "tutorial.ship.deploy.content.1": "Cabins need at least 1 operator to function. Each deployed operator boosts production efficiency.",
+  "tutorial.ship.deploy.content.2": "Operators consume mood over time and rest at the Central Hub when exhausted.",
+  "tutorial.ship.deploy.content.3": "Resting operators don't provide deployment effects until mood is restored.",
+  
+  "tutorial.ship.trust.title": "Operator Trust",
+  "tutorial.ship.trust.content.1": "Increase trust to unlock more talent arrays and archive content.",
+  "tutorial.ship.trust.content.2": "Interact with or gift operators to increase trust. Preferred gifts give more trust.",
+  "tutorial.ship.trust.content.3": "Operators in Central Command gain trust over time, even when you're offline.",
+  
+  "tutorial.ship.contact.title": "Operator Terminal",
+  "tutorial.ship.contact.content.1": "Summon any operator to your location through the Central Hub terminal.",
+  
+  "tutorial.ship.lounge.title": "Lounge",
+  "tutorial.ship.lounge.content.1": "Display etchings, operator records, and weapons for visitors to see.",
+  "tutorial.ship.lounge.content.2": "Check recent visitor information at the guest terminal.",
+  "tutorial.ship.lounge.content.3": "Visit friend ships via teleporters for help and credit rewards.",
+  
+  "tutorial.ship.clue.title": "Clue Collection",
+  "tutorial.ship.clue.content.1": "Assign operators to the Lounge to collect clues and earn credits over time.",
+  
+  "tutorial.ship.display.title": "Display Items",
+  "tutorial.ship.display.content.1": "Display collected items in the Gallery Tower. Items have no stat effects.",
+  
+  "tutorial.ship.stasis.title": "Stasis Core",
+  "tutorial.ship.stasis.content.1": "Visit the Stasis Core and touch the Protocol Singularity to switch administrator identity.",
+  
+  "tutorial.ship.credit.title": "Credit Earning",
+  "tutorial.ship.credit.content.1": "Earn credits by helping friends' production, clue collection, and completing their delivery quests.",
+  
+  "tutorial.ship.visit.title": "Visiting Friends",
+  "tutorial.ship.visit.content.1": "View friends' displayed etchings, operator records, weapons, and display items.",
+  "tutorial.ship.visit.content.2": "Use their material supply terminal to check and sell flexible demand goods.",
+  "tutorial.ship.visit.content.3": "Help production and exchange intelligence for credit rewards.",
+  
+  "tutorial.ship.pending.title": "Pending Cabins",
+  "tutorial.ship.pending.content.1": "Central Command level unlocks reserved areas for cabin construction.",
+  
+  "tutorial.ship.upgrade.title": "Cabin Upgrades",
+  "tutorial.ship.upgrade.content.1": "Upgrade Central Command to increase cabin level caps for more operators and production content.",
+  "tutorial.ship.upgrade.content.2": "Aerospace materials for upgrades are collected from resource recycling stations."
+}

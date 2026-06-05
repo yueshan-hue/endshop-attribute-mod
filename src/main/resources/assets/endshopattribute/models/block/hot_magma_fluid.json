@@ -1,0 +1,6 @@
+{
+  "textures": {
+    "still": "endshopattribute:block/hot_magma_still",
+    "flowing": "endshopattribute:block/hot_magma_flow"
+  }
+}

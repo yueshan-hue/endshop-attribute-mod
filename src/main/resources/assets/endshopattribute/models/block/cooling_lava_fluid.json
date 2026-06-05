@@ -1,0 +1,6 @@
+{
+  "textures": {
+    "still": "endshopattribute:block/cooling_lava_still",
+    "flowing": "endshopattribute:block/cooling_lava_flow"
+  }
+}

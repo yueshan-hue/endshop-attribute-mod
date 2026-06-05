@@ -1,0 +1,6 @@
+{
+  "textures": {
+    "still": "endshopattribute:block/grape_juice_still",
+    "flowing": "endshopattribute:block/grape_juice_flow"
+  }
+}

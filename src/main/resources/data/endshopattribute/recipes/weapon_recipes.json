@@ -1,0 +1,210 @@
+{
+  "recipes": [
+    {
+      "type": "minecraft:crafting_shaped",
+      "pattern": [
+        " X ",
+        "XIX",
+        " I "
+      ],
+      "key": {
+        "X": { "item": "minecraft:iron_ingot" },
+        "I": { "item": "minecraft:stick" }
+      },
+      "result": { "item": "endshopattribute:basic_sword" }
+    },
+    {
+      "type": "minecraft:crafting_shaped",
+      "pattern": [
+        "XEX",
+        "XIX",
+        " I "
+      ],
+      "key": {
+        "X": { "item": "minecraft:iron_ingot" },
+        "E": { "item": "minecraft:ender_pearl" },
+        "I": { "item": "minecraft:stick" }
+      },
+      "result": { "item": "endshopattribute:iron_sword_ender" }
+    },
+    {
+      "type": "minecraft:crafting_shaped",
+      "pattern": [
+        " S ",
+        " S ",
+        " I "
+      ],
+      "key": {
+        "S": { "item": "minecraft:diamond" },
+        "I": { "item": "minecraft:stick" }
+      },
+      "result": { "item": "endshopattribute:steel_blade" }
+    },
+    {
+      "type": "minecraft:crafting_shaped",
+      "pattern": [
+        " E ",
+        " S ",
+        " I "
+      ],
+      "key": {
+        "E": { "item": "minecraft:emerald" },
+        "S": { "item": "minecraft:diamond" },
+        "I": { "item": "minecraft:stick" }
+      },
+      "result": { "item": "endshopattribute:crystal_blade" }
+    },
+    {
+      "type": "minecraft:crafting_shaped",
+      "pattern": [
+        "S S",
+        " I ",
+        " I "
+      ],
+      "key": {
+        "S": { "item": "minecraft:iron_ingot" },
+        "I": { "item": "minecraft:stick" }
+      },
+      "result": { "item": "endshopattribute:short_blade" }
+    },
+    {
+      "type": "minecraft:crafting_shaped",
+      "pattern": [
+        "EE",
+        "EX",
+        " I "
+      ],
+      "key": {
+        "E": { "item": "minecraft:ender_eye" },
+        "X": { "item": "minecraft:diamond" },
+        "I": { "item": "minecraft:stick" }
+      },
+      "result": { "item": "endshopattribute:ender_katana" }
+    },
+    {
+      "type": "minecraft:crafting_shaped",
+      "pattern": [
+        "ABA",
+        "AXA",
+        " I "
+      ],
+      "key": {
+        "A": { "item": "minecraft:diamond" },
+        "B": { "item": "minecraft:netherite_ingot" },
+        "X": { "item": "minecraft:ender_eye" },
+        "I": { "item": "minecraft:stick" }
+      },
+      "result": { "item": "endshopattribute:abyssal_blade" }
+    },
+    {
+      "type": "minecraft:crafting_shaped",
+      "pattern": [
+        "  X",
+        " X ",
+        "I  "
+      ],
+      "key": {
+        "X": { "item": "minecraft:iron_ingot" },
+        "I": { "item": "minecraft:stick" }
+      },
+      "result": { "item": "endshopattribute:basic_staff" }
+    },
+    {
+      "type": "minecraft:crafting_shaped",
+      "pattern": [
+        "  X",
+        " X ",
+        "I X"
+      ],
+      "key": {
+        "X": { "item": "minecraft:gold_ingot" },
+        "I": { "item": "minecraft:stick" }
+      },
+      "result": { "item": "endshopattribute:arcane_staff" }
+    },
+    {
+      "type": "minecraft:crafting_shaped",
+      "pattern": [
+        "  X",
+        " BX",
+        "I X"
+      ],
+      "key": {
+        "X": { "item": "minecraft:blaze_rod" },
+        "B": { "item": "minecraft:magma_cream" },
+        "I": { "item": "minecraft:stick" }
+      },
+      "result": { "item": "endshopattribute:flame_staff" }
+    },
+    {
+      "type": "minecraft:crafting_shaped",
+      "pattern": [
+        "  X",
+        " BX",
+        "I X"
+      ],
+      "key": {
+        "X": { "item": "minecraft:ice" },
+        "B": { "item": "minecraft:blue_ice" },
+        "I": { "item": "minecraft:stick" }
+      },
+      "result": { "item": "endshopattribute:frost_staff" }
+    },
+    {
+      "type": "minecraft:crafting_shaped",
+      "pattern": [
+        "  X",
+        " BX",
+        "I X"
+      ],
+      "key": {
+        "X": { "item": "minecraft:prismarine_shard" },
+        "B": { "item": "minecraft:heart_of_the_sea" },
+        "I": { "item": "minecraft:stick" }
+      },
+      "result": { "item": "endshopattribute:storm_caller" }
+    },
+    {
+      "type": "minecraft:crafting_shaped",
+      "pattern": [
+        "ABA",
+        "AXA",
+        "AIA"
+      ],
+      "key": {
+        "A": { "item": "minecraft:diamond" },
+        "B": { "item": "minecraft:nether_star" },
+        "X": { "item": "minecraft:ender_eye" },
+        "I": { "item": "minecraft:blaze_rod" }
+      },
+      "result": { "item": "endshopattribute:chaos_orb" }
+    },
+    {
+      "type": "minecraft:crafting_shaped",
+      "pattern": [
+        "  X",
+        " X ",
+        "I  "
+      ],
+      "key": {
+        "X": { "item": "minecraft:iron_ingot" },
+        "I": { "item": "minecraft:stick" }
+      },
+      "result": { "item": "endshopattribute:void_spear" }
+    },
+    {
+      "type": "minecraft:crafting_shaped",
+      "pattern": [
+        "XXX",
+        "XAX",
+        " I "
+      ],
+      "key": {
+        "X": { "item": "minecraft:netherite_ingot" },
+        "A": { "item": "minecraft:dragon_head" },
+        "I": { "item": "minecraft:stick" }
+      },
+      "result": { "item": "endshopattribute:dragon_slayer" }
+    }
+  ]
+}

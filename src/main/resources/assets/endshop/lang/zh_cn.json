@@ -1,0 +1,215 @@
+{
+  "item.endshop.encyclopedia_book": "终末地百科",
+  "item.endshop.encyclopedia_book.tooltip": "点击打开教程百科",
+  
+  "gui.endshop.encyclopedia.title": "终末地百科",
+  "gui.endshop.encyclopedia.select_hint": "选择一个教程查看详情",
+  "gui.endshop.encyclopedia.related": "相关教程：",
+  
+  "tutorial.category.interface": "基本界面",
+  "tutorial.category.growth": "干员成长",
+  "tutorial.category.exploration": "探索进程",
+  "tutorial.category.construction": "地区建设",
+  "tutorial.category.ship": "帝江号",
+  
+  "tutorial.unlock.always": "默认解锁",
+  "tutorial.unlock.has_operator": "拥有至少1名干员",
+  "tutorial.unlock.has_elite": "拥有精英化干员",
+  
+  "tutorial.interface.protocol.title": "协议同步器",
+  "tutorial.interface.protocol.content.1": "协议同步器是集成探索中各项功能的控制面板。",
+  "tutorial.interface.protocol.content.2": "点击中央区域可打开地区总览，按下M键也可打开。",
+  
+  "tutorial.interface.map.title": "地图",
+  "tutorial.interface.map.content.1": "在地图中可查看当前区域的地形与各项信息。",
+  "tutorial.interface.map.content.2": "可选中地图上的各种标记物查看具体内容，如协议传送点、任务追踪点等。",
+  
+  "tutorial.interface.inventory.title": "背包与仓库",
+  "tutorial.interface.inventory.content.1": "在塔卫二采集到的物品，以及通过集成工业系统生产的物品，会存放在背包与仓库中。",
+  "tutorial.interface.inventory.content.2": "当背包装满物品后，无法将新的物品放入背包。",
+  
+  "tutorial.interface.vault.title": "贵重品库",
+  "tutorial.interface.vault.content.1": "武器、基质、装备和其他珍贵物品会存储于贵重品库中，与背包、仓库不共通。",
+  
+  "tutorial.interface.team.title": "编队",
+  "tutorial.interface.team.content.1": "在编队界面中，可以查看并调整当前探索小队的编队情况。请合理安排干员编队以应对不同的挑战。",
+  
+  "tutorial.interface.friends.title": "好友",
+  "tutorial.interface.friends.content.1": "个人名片中可查看管理员的各项信息，可用于对其他玩家显示。",
+  "tutorial.interface.friends.content.2": "好友系统中集成了个人名片、好友列表、添加好友等功能。",
+  
+  "tutorial.interface.glory.title": "光荣之路",
+  "tutorial.interface.glory.content.1": "光荣之路中收纳了塔卫二蚀刻章的各种信息，可以自由编辑展示已获得的蚀刻章。",
+  "tutorial.interface.glory.content.2": "编辑好的蚀刻章会在个人名片与帝江号蚀刻章展示墙处展示。",
+  
+  "tutorial.interface.archive.title": "档案库",
+  "tutorial.interface.archive.content.1": "情报档案库是由终末地情报办公室S.O.W.维护的信息系统。",
+  "tutorial.interface.archive.content.2": "可在情报采集中，收集各个事件相关的线索，进行事件调查。",
+  
+  "tutorial.growth.upgrade.title": "干员升级",
+  "tutorial.growth.upgrade.content.1": "在干员详情页面中，可以通过消耗干员经验培养素材，增加干员的经验，提升干员的等级。",
+  "tutorial.growth.upgrade.content.2": "提升等级会提升干员的能力值与生命值。达到等级上限后需要进行精英化才能继续提升。",
+  
+  "tutorial.growth.talent.title": "天赋阵列",
+  "tutorial.growth.talent.content.1": "在干员的天赋阵列中，可以查看干员所有的战斗技能、能力与天赋、精英化进程。",
+  "tutorial.growth.talent.content.2": "精英化之后，可以提升战斗技能等级，激活更多的技能节点。",
+  
+  "tutorial.growth.attributes.title": "干员能力值",
+  "tutorial.growth.attributes.content.1": "每位干员都具备力量、敏捷、智识、意志四种能力值，四种能力会为干员提供不同属性加成。",
+  "tutorial.growth.attributes.content.2": "主能力提升时会额外提供大量攻击力加成，副能力则提供少量攻击力加成。",
+  
+  "tutorial.growth.potential.title": "干员潜能",
+  "tutorial.growth.potential.content.1": "可使用干员信物，提升干员潜能阶段，获得更多加成。重复招募干员时可获取该干员的潜能信物。",
+  "tutorial.growth.potential.content.2": "解锁干员的潜能阶段01、03、05时，能够获取干员留影，并在帝江号上自定义展示。",
+  
+  "tutorial.growth.weapon.title": "武器",
+  "tutorial.growth.weapon.content.1": "武器会为干员提供攻击力加成，每件武器都拥有若干个武器技能，分别提供不同的属性加成与技能效果。",
+  "tutorial.growth.weapon.content.2": "可将武器升级素材和其他武器作为经验素材进行武器升级。当武器达到一定等级时，需要使用武器突破素材来进行突破。",
+  
+  "tutorial.growth.matrix.title": "基质",
+  "tutorial.growth.matrix.content.1": "有时在战斗后，可以获取到活性化物质——基质。每个基质都有若干种能够对应提升的武器技能。",
+  
+  "tutorial.growth.matrix_etching.title": "基质蚀刻",
+  "tutorial.growth.matrix_etching.content.1": "可通过消耗不需要的基质，强化现有的基质。每次需要消耗一个无瑕基质，对另一个无瑕基质的一个附加技能进行蚀刻。",
+  "tutorial.growth.matrix_etching.content.2": "如果蚀刻成功，则基质的附加技能等级会获得提升。如果蚀刻失败，则会产生一定数量的冷却脂。",
+  "tutorial.growth.matrix_etching.content.3": "可使用一定数量的冷却脂，进行必定成功的基质蚀刻。",
+  
+  "tutorial.growth.equipment.title": "装备",
+  "tutorial.growth.equipment.content.1": "在装备页面中，可以为干员穿戴与更换各个部件的装备。每位干员都可穿戴护甲、护手和两件配件总共四件装备。",
+  
+  "tutorial.growth.equipment_craft.title": "装备制造",
+  "tutorial.growth.equipment_craft.content.1": "可使用集成工业系统制造装备，能够提高使用者的作战能力。获取装备制造模板后，即可制造对应的装备。",
+  "tutorial.growth.equipment_craft.content.2": "制造装备需要调度券与装备原件，装备原件可以通过装备原件机进行制造。",
+  
+  "tutorial.growth.equipment_refine.title": "装备精锻",
+  "tutorial.growth.equipment_refine.content.1": "装备精锻可通过消耗材料来提升金色品质装备的属性，可对金色品质装备的各初始属性进行精锻。",
+  "tutorial.growth.equipment_refine.content.2": "每次进行精锻操作，需消耗一件与待精锻装备相同部位的金色品质装备，以及一个与待精锻装备所属地区相同的精锻助剂。",
+  "tutorial.growth.equipment_refine.content.3": "作为精锻耗费的装备需含有待精锻属性，且初始值不小于待精锻装备对应属性初始值。",
+  "tutorial.growth.equipment_refine.content.4": "每次对装备属性进行精锻时，将积累精锻进度。积累达到上限时，下一次该装备属性精锻强化将必定成功。",
+  
+  "tutorial.exploration.permission.title": "权限等阶与行动资历",
+  "tutorial.exploration.permission.content.1": "推进主线任务达到一定阶段后，往往需要达到更高的权限等阶。随着权限等阶的提升，可以获得各种奖励。",
+  "tutorial.exploration.permission.content.2": "完成任务、冒险探索、探索协议空间、放置矿机等各项行动都能为管理员积累行动资历。",
+  "tutorial.exploration.permission.content.3": "可以在协议同步器中打开等阶晋升，查看后续权限等阶的奖励。",
+  
+  "tutorial.exploration.level.title": "探索等级",
+  "tutorial.exploration.level.content.1": "探索等级的提升会产生诸多影响：干员等级上限提升、稀有采集物和稀有矿物的存在数量上限提升、协议空间开放等级提升。",
+  "tutorial.exploration.level.content.2": "随着探索等级的提升，世界中敌人的等级也将一并提升。",
+  "tutorial.exploration.level.content.3": "探索等级达到3级之后，每次提升还需要完成探索等级验证任务才能提升。",
+  "tutorial.exploration.level.content.4": "可以在协议同步器中进行探索等级的下调和还原，每次下调后将会有一定的冷却时间。",
+  
+  "tutorial.exploration.manual.title": "行动手册",
+  "tutorial.exploration.manual.content.1": "行动手册系统中集成了行动节点、日常任务、战术训练等功能，可帮助您更快熟悉塔卫二的各项事务。",
+  
+  "tutorial.exploration.craft.title": "简易制作系统",
+  "tutorial.exploration.craft.content.1": "可在背包中进行简易制作，将原材料制作为有用的物品。例如可通过简易制作，将荞花制作成能够回复生命值的荞花粉末。",
+  
+  "tutorial.exploration.collect.title": "简制手册",
+  "tutorial.exploration.collect.content.1": "简制手册会记录采集过的各种物品的数量，根据不同资源的累计采集数量进度，可以领取不同的奖励，包括新的简制配方和产物升级。",
+  
+  "tutorial.exploration.item_use.title": "背包中物品的使用",
+  "tutorial.exploration.item_use.content.1": "获得可使用物品后，可以在背包中选中该物品并使用。使用后通常可以带来回复或增益的效果。",
+  
+  "tutorial.exploration.tactical.title": "战术物品",
+  "tutorial.exploration.tactical.content.1": "战术物品可以为战斗带来增益效果。可以在装备页面为每名干员装备一种战术物品，每种战术物品都有不同的生效条件及使用次数上限。",
+  
+  "tutorial.construction.system.title": "地区建设系统",
+  "tutorial.construction.system.content.1": "终末地的目标是建设发展塔卫二的各个地区，可通过地区建设系统来实现，居民的据点建设就是重要的一环。",
+  "tutorial.construction.system.content.2": "探索地区、向地区据点供货及其他各种方式都将获得地区建设值，累计地区建设值可提升地区建设等级。",
+  
+  "tutorial.construction.base.title": "据点管理",
+  "tutorial.construction.base.content.1": "与据点建立联系后，即可开启据点供货。据点会随时间生产谷地调度券。",
+  "tutorial.construction.base.content.2": "可以通过交易据点需要的货物获取据点存量的凭证。",
+  "tutorial.construction.base.content.3": "当获得足量据点发展值后，可进一步提升据点发展阶段，丰富据点需要的货品并获得更多报酬。",
+  
+  "tutorial.construction.supply.title": "物资调度",
+  "tutorial.construction.supply.content.1": "在物资调度中，可使用谷地调度券以较多的折扣购买商品，可通过升级物资调度员解锁更多商品的购买权限。",
+  
+  "tutorial.construction.flex.title": "弹性需求物资",
+  "tutorial.construction.flex.content.1": "弹性需求物资的价格会每天发生波动，可在价格较低时买入，在价格较高时出售以获取利润。",
+  "tutorial.construction.flex.content.2": "好友飞船上的弹性需求物资价格与当地价格存在差异，可前往拜访好友的飞船进行出售。",
+  
+  "tutorial.construction.storage.title": "仓储节点",
+  "tutorial.construction.storage.content.1": "通过解锁与升级仓储节点，可增加对应地区的仓库库存上限。",
+  
+  "tutorial.construction.delivery.title": "装箱运送",
+  "tutorial.construction.delivery.content.1": "装箱运送需要使用指定类型的物品进行装箱，通过升级仓储节点可解锁新的可运输类型、容量更大的包裹。",
+  "tutorial.construction.delivery.content.2": "装箱运送的目标是：在取货点取得货物，再运输至目标送货点。",
+  "tutorial.construction.delivery.content.3": "可通过接取他人委托的运送任务来赚取调度券，每日有接取上限。",
+  
+  "tutorial.construction.delegate.title": "转交运送委托",
+  "tutorial.construction.delegate.content.1": "货物装箱并接取运送委托后，可在任务系统中，将该送货任务委托给他人派送。",
+  "tutorial.construction.delegate.content.2": "将委托转交出去后，若被其他玩家完成，则双方均可获得等额的调度券尾款。",
+  
+  "tutorial.construction.monitor.title": "环境监测",
+  "tutorial.construction.monitor.content.1": "在环境监测终端中，可以通过接取并完成监测委托，获得报酬。每个监测委托都需要拍摄特定的图像进行记录。",
+  "tutorial.construction.monitor.content.2": "环境监测终端需要解锁后才能使用，可以通过花费调度券进行升级。",
+  "tutorial.construction.monitor.content.3": "看到光点时进行交互即可进入拍照模式，当相机中出现拍摄目标时拍下照片，即可完成委托。",
+  
+  "tutorial.construction.farming.title": "种植",
+  "tutorial.construction.farming.content.1": "可以在简易制作的种植调配类别中制造各种田块，拥有田块后将其放置在特定区域进行种植。种植有育苗、浇水、成长、收获四个阶段。",
+  
+  "tutorial.construction.wuling_farming.title": "武陵地区种植",
+  "tutorial.construction.wuling_farming.content.1": "部分田块只能在武陵地区种植，比如金石稻田块。部分田块需要进行多次浇水，可利用洒水机实现自动化浇水。",
+  "tutorial.construction.wuling_farming.content.2": "利用洒水机可实现自动化浇水。",
+  
+  "tutorial.construction.defense.title": "区域防护",
+  "tutorial.construction.defense.content.1": "部分据点中会设立预警终端，每当据点等级提升后，预警终端将提示新的入侵威胁。",
+  "tutorial.construction.defense.content.2": "预警终端在据点中已经显示出敌人的入侵路线，敌人会以此路线行动，破坏终点的指挥核心。",
+  "tutorial.construction.defense.content.3": "我方将在据点内部署指挥核心，敌人会试图破坏它。一旦防守作战开始，必须保护指挥核心不被敌人摧毁。",
+  "tutorial.construction.defense.content.4": "当入侵威胁存在时，完成干员介入作战后据点将进入短期安全，居民积累调度券的效率会获得临时加成。",
+  "tutorial.construction.defense.content.5": "完成同一风险度的自动防御作战，居民积累调度券的效率将会永久增加。",
+  
+  "tutorial.ship.core.title": "总控中枢",
+  "tutorial.ship.core.content.1": "总控中枢承担着帝江号的管理职能，在总控中枢的中控台可以查看帝江号的整体信息，可进行所有舱室的进驻管理。",
+  
+  "tutorial.ship.manufacture.title": "制造舱",
+  "tutorial.ship.manufacture.content.1": "制造舱可以随时间生产干员培养素材和武器培养素材。",
+  "tutorial.ship.manufacture.content.2": "在制造舱选定制造方案和数量后，进驻干员就会开始制造工作。升级舱室后，可以解锁更多制造方案。",
+  
+  "tutorial.ship.cultivate.title": "培养舱",
+  "tutorial.ship.cultivate.content.1": "培养舱可以生产干员突破、技能提升、武器进阶等培养素材。",
+  "tutorial.ship.cultivate.content.2": "在培养舱进行培养还需用到一种特殊材料——基核。基核可以从原有材料中提取获得，但同时也会消耗掉原有材料。",
+  
+  "tutorial.ship.deploy.title": "干员进驻与状态变化",
+  "tutorial.ship.deploy.content.1": "功能舱室至少要进驻1名干员才能正常运转，进驻的每个干员都可以提升舱室的生产效能。",
+  "tutorial.ship.deploy.content.2": "进驻在功能舱室的干员会随时间消耗心情，当心情耗尽后干员会自行前往中央环厅进行休息。",
+  "tutorial.ship.deploy.content.3": "休息期间将无法提供进驻效果，在干员心情回满后也会自动返回舱室进行工作。",
+  
+  "tutorial.ship.trust.title": "干员信赖度",
+  "tutorial.ship.trust.content.1": "提升干员信赖度，可以解锁更多天赋阵列和档案内容，会提升干员与管理员在帝江号上的互动效果。",
+  "tutorial.ship.trust.content.2": "与正在帝江号上活动的干员互动，可以与干员对话或送礼给干员。赠送符合干员偏好的礼物可提供更多的信赖。",
+  "tutorial.ship.trust.content.3": "进驻总控中枢的干员会随时间持续提升与管理员之间的信赖度，管理员不在帝江号时信赖度也会持续累积。",
+  
+  "tutorial.ship.contact.title": "干员联络台",
+  "tutorial.ship.contact.content.1": "想要快速找到某位干员，可在中央环厅的干员联络台处将其直接召集到身边。",
+  
+  "tutorial.ship.lounge.title": "会客室",
+  "tutorial.ship.lounge.content.1": "收集到的蚀刻章、干员履历和武器可放置在会客室中进行展示，供来访的好友参观。",
+  "tutorial.ship.lounge.content.2": "在访客终端可查看最近来访的好友信息及其参与的活动。",
+  "tutorial.ship.lounge.content.3": "可通过传送台前往好友飞船进行参观、助力、交流等活动，可获得信用奖励。",
+  
+  "tutorial.ship.clue.title": "线索收集",
+  "tutorial.ship.clue.content.1": "通过会客室情报区的线索板或总控中枢可打开线索收集界面，将干员进驻在会客室中即可随时间收集线索并获取信用奖励。",
+  
+  "tutorial.ship.display.title": "陈列品",
+  "tutorial.ship.display.content.1": "旅途中收集到的各类陈列品可以放置在行迹高塔中进行展示，陈列品没有实际的加成效果。",
+  
+  "tutorial.ship.stasis.title": "静滞核心",
+  "tutorial.ship.stasis.content.1": "前往帝江号静滞核心，触摸协议奇点，可以切换管理员的身份。",
+  
+  "tutorial.ship.credit.title": "信用获取",
+  "tutorial.ship.credit.content.1": "拜访好友飞船对其舱室进行生产助力可获取信用，还可通过线索收集、情报交流以及帮好友完成运送委托等更多方式获得信用。",
+  
+  "tutorial.ship.visit.title": "拜访好友",
+  "tutorial.ship.visit.content.1": "在好友飞船上可参观查看对方展示的蚀刻章、干员履历、武器以及陈列品等内容。",
+  "tutorial.ship.visit.content.2": "使用好友飞船上的物资调度终端，可查看对方的弹性需求物资价格，并以该价格出售自身的库存货品。",
+  "tutorial.ship.visit.content.3": "在访客终端界面中查看好友的舱室情况，可进行生产助力、情报交流等活动，可获得信用奖励。",
+  
+  "tutorial.ship.pending.title": "待建舱室",
+  "tutorial.ship.pending.content.1": "随着总控中枢等级的提升，帝江号中的预留区会逐步开放，为建造舱室提供更多可用的空间。",
+  
+  "tutorial.ship.upgrade.title": "舱室升级",
+  "tutorial.ship.upgrade.content.1": "总控中枢等级升级后可提升特定舱室的等级上限，升级这些舱室可提升进驻干员数量并解锁更多生产内容。",
+  "tutorial.ship.upgrade.content.2": "升级舱室所需的航天建材可在各地的资源回收站中定期收取获得。"
+}

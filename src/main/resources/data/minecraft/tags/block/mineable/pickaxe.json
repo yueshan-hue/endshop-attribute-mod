@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "endshopattribute:equipment_forge",
+    "endshopattribute:equipment_refine"
+  ]
+}

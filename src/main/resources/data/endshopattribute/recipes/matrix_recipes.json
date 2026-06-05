@@ -1,0 +1,60 @@
+{
+  "recipes": [
+    {
+      "type": "minecraft:crafting_shaped",
+      "pattern": [
+        "RGR",
+        "GSG",
+        "RGR"
+      ],
+      "key": {
+        "R": { "item": "minecraft:redstone" },
+        "G": { "item": "minecraft:gold_ingot" },
+        "S": { "item": "minecraft:iron_ingot" }
+      },
+      "result": { "item": "endshopattribute:matrix_striker_t1", "count": 2 }
+    },
+    {
+      "type": "minecraft:crafting_shaped",
+      "pattern": [
+        "RGR",
+        "GSG",
+        "RGR"
+      ],
+      "key": {
+        "R": { "item": "minecraft:lapis_lazuli" },
+        "G": { "item": "minecraft:gold_ingot" },
+        "S": { "item": "minecraft:iron_ingot" }
+      },
+      "result": { "item": "endshopattribute:matrix_guardian_t1", "count": 2 }
+    },
+    {
+      "type": "minecraft:crafting_shaped",
+      "pattern": [
+        "RGR",
+        "GSG",
+        "RGR"
+      ],
+      "key": {
+        "R": { "item": "minecraft:glowstone_dust" },
+        "G": { "item": "minecraft:gold_ingot" },
+        "S": { "item": "minecraft:iron_ingot" }
+      },
+      "result": { "item": "endshopattribute:matrix_mage_t1", "count": 2 }
+    },
+    {
+      "type": "minecraft:crafting_shaped",
+      "pattern": [
+        "RGR",
+        "GSG",
+        "RGR"
+      ],
+      "key": {
+        "R": { "item": "minecraft:bone" },
+        "G": { "item": "minecraft:gold_ingot" },
+        "S": { "item": "minecraft:iron_ingot" }
+      },
+      "result": { "item": "endshopattribute:matrix_healer_t1", "count": 2 }
+    }
+  ]
+}

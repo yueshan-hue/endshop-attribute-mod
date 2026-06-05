@@ -1,0 +1,6 @@
+{
+  "textures": {
+    "still": "endshopattribute:block/void_erosion_still",
+    "flowing": "endshopattribute:block/void_erosion_flow"
+  }
+}

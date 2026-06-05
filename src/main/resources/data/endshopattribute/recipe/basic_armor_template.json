@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["PPP", "PLP", "PPP"],
+  "key": {
+    "P": { "item": "minecraft:paper" },
+    "L": { "item": "minecraft:leather" }
+  },
+  "result": { "id": "endshopattribute:basic_armor_template", "count": 1 }
+}

@@ -1,0 +1,6 @@
+{
+  "textures": {
+    "still": "endshopattribute:block/blaze_food_still",
+    "flowing": "endshopattribute:block/blaze_food_flow"
+  }
+}

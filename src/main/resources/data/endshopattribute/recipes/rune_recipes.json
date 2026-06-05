@@ -1,0 +1,61 @@
+{
+  "recipes": [
+    {
+      "type": "minecraft:crafting_shaped",
+      "pattern": [
+        "RER",
+        "EDE",
+        "RER"
+      ],
+      "key": {
+        "R": { "item": "minecraft:redstone" },
+        "E": { "item": "minecraft:emerald" },
+        "D": { "item": "minecraft:diamond" }
+      },
+      "result": { "item": "endshopattribute:rune_el", "count": 2 }
+    },
+    {
+      "type": "minecraft:crafting_shaped",
+      "pattern": [
+        "RQR",
+        "QTQ",
+        "RQR"
+      ],
+      "key": {
+        "R": { "item": "minecraft:redstone" },
+        "Q": { "item": "minecraft:quartz" },
+        "T": { "item": "minecraft:gold_ingot" }
+      },
+      "result": { "item": "endshopattribute:rune_tir", "count": 2 }
+    },
+    {
+      "type": "minecraft:crafting_shaped",
+      "pattern": [
+        "GEG",
+        "ESE",
+        "GEG"
+      ],
+      "key": {
+        "G": { "item": "minecraft:gold_ingot" },
+        "E": { "item": "minecraft:emerald" },
+        "S": { "item": "endshopattribute:orirock_cube" }
+      },
+      "result": { "item": "endshopattribute:rune_sol", "count": 1 }
+    },
+    {
+      "type": "minecraft:crafting_shaped",
+      "pattern": [
+        "AEA",
+        "LNL",
+        "AEA"
+      ],
+      "key": {
+        "A": { "item": "minecraft:amethyst_shard" },
+        "E": { "item": "minecraft:emerald" },
+        "L": { "item": "minecraft:lapis_lazuli" },
+        "N": { "item": "minecraft:nether_star" }
+      },
+      "result": { "item": "endshopattribute:rune_neo", "count": 1 }
+    }
+  ]
+}

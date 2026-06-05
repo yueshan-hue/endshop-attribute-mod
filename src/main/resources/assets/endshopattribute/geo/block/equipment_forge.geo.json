@@ -1,0 +1,31 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.equipment_forge",
+				"texture_width": 64,
+				"texture_height": 64,
+				"visible_bounds_width": 2,
+				"visible_bounds_height": 1.5,
+				"visible_bounds_offset": [0, 0.5, 0]
+			},
+			"bones": [
+				{
+					"name": "root",
+					"pivot": [8, 0, 8],
+					"cubes": [
+						{"origin": [0, 0, 0], "size": [16, 2, 16], "uv": [0, 0]},
+						{"origin": [1, 2, 1], "size": [14, 1, 14], "uv": [0, 0]},
+						{"origin": [2, 3, 2], "size": [12, 6, 12], "uv": [0, 0]},
+						{"origin": [5, 4, 0], "size": [6, 4, 2], "uv": [0, 0]},
+						{"origin": [7, 5, 0], "size": [2, 2, 1], "uv": [0, 0]},
+						{"origin": [0, 4, 6], "size": [2, 5, 4], "uv": [0, 0]},
+						{"origin": [14, 4, 6], "size": [2, 5, 4], "uv": [0, 0]},
+						{"origin": [4, 9, 4], "size": [8, 2, 8], "uv": [0, 0]}
+					]
+				}
+			]
+		}
+	]
+}

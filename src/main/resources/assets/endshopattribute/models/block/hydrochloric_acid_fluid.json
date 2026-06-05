@@ -1,0 +1,6 @@
+{
+  "textures": {
+    "still": "endshopattribute:block/hydrochloric_acid_still",
+    "flowing": "endshopattribute:block/hydrochloric_acid_flow"
+  }
+}
