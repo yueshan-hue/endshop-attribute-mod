@@ -3,7 +3,8 @@
   "package": "com.endshop.job.mixin",
   "compatibilityLevel": "JAVA_21",
   "client": [
-    "InventoryScreenMixin"
+    "InventoryScreenMixin",
+    "GuiMixin"
   ],
   "mixins": [],
   "injectors": {
